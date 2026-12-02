@@ -1,0 +1,1540 @@
+[
+  {
+    "pmid": "43117315",
+    "doi": "10.1016/j.jvir.2026.109036",
+    "title": "Lessons in IR: Septic Pulmonary Emboli from a Biliary-Transjugular Intrahepatic Portosystemic Shunt Fistula after Biliary Stent Exchange.",
+    "abstract": "",
+    "authors": [
+      "Patel Ranjan Kumar",
+      "Tripathy Taraprasad",
+      "Rajesh Sasidharan",
+      "Behera Srikant",
+      "Kar Saswati",
+      "Nayak Hemanta Kumar"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-09-12",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43110354",
+    "doi": "10.1016/j.jvir.2026.109217",
+    "title": "Toe Pulse-Oximetry Plethysmography during Iliofemoral Venous Stenting: A Simple Adjunct to Detect Arterial Compromise.",
+    "abstract": "",
+    "authors": [
+      "Friedmam Adie",
+      "Bryce Yolanda",
+      "Latzman Jonathan",
+      "Ghosn Youssef"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-30",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43110353",
+    "doi": "10.1016/j.jvir.2026.109216",
+    "title": "Public Medicare Claims Data Substantially Undercount Percutaneous Lung Tumor Ablation.",
+    "abstract": "",
+    "authors": [
+      "Gunderman Peter",
+      "Hanna Nasser",
+      "Fintelmann Florian J"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-28",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43096959",
+    "doi": "10.1016/j.jvir.2026.109154",
+    "title": "National Comprehensive Cancer Network: The Room Where It Happens.",
+    "abstract": "",
+    "authors": [
+      "Brown Daniel B",
+      "Meranze Steven G"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-25",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43085490",
+    "doi": "10.1016/j.jvir.2026.109212",
+    "title": "Endovascular removal of chronically indwelling transjugular intrahepatic portosystemic shunts to treat refractory endoTIPSitis: a report of two cases.",
+    "abstract": "",
+    "authors": [
+      "Triana Brian P",
+      "Orakzai Sherayar",
+      "Workman C Spencer",
+      "Arslan Bulent",
+      "von Beck Kelly",
+      "Kim Charles Y",
+      "Ronald James"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-25",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43085233",
+    "doi": "10.1016/j.jvir.2026.109186",
+    "title": "Marjolin Ulcer Complicating Long-Standing Venous Obstruction.",
+    "abstract": "",
+    "authors": [
+      "Ding Peng-Xu",
+      "Li Lei"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-25",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43078391",
+    "doi": "10.1016/j.jvir.2026.109208",
+    "title": "Radiomics-Based Prediction of Post-TACE Milan Criteria Status and Survival Outcomes in Hepatocellular Carcinoma: A Retrospective Machine Learning Study.",
+    "abstract": "PURPOSE: To develop and evaluate machine learning models integrating radiomic features from pre- and post-transarterial chemoembolization (TACE) CT and MRI with clinical variables to predict 6-month Milan criteria status, overall survival (OS), and time to progression (TTP) in hepatocellular carcinoma (HCC). MATERIALS AND METHODS: This retrospective single-center study included 428 treatment-naive patients with biopsy-confirmed HCC who underwent conventional TACE (2010-2025) with post-TACE CT, pre- and post-TACE MRI, and 6-month imaging follow-up. nnU-Net segmented CT (liver, lipiodol, tumor) and MRI (liver, tumor) compartments, and radiomic features were extracted. Five feature configurations (shape and first-order features, alone and with clinical variables, and both combined with clinical variables) were evaluated. AutoGluon predicted 6-month Milan status, evaluated by repeated 5×5 cross-validation (area under the receiver operating characteristic curve [AUC]) and compared with clinical-only and baseline-Milan reference models; OS and TTP were assessed by concordance index (C-index) with leakage-corrected repeated cross-validation. RESULTS: Cross-validated Milan AUCs were 0.766-0.791 for radiomic configurations, exceeding a clinical-only model (0.711) but not baseline Milan status alone (0.842); adding shape features to clinical variables and baseline Milan status did not improve discrimination (0.874 vs 0.865; P = .43). Shape features with clinical variables had the numerically highest C-index for OS (0.647) and TTP (0.571), without improvement over clinical-only models. CONCLUSION: Shape descriptors carried most of the imaging signal for 6-month Milan status, adding discrimination beyond clinical variables but not beyond baseline Milan status; survival discrimination was modest (OS) to near chance (TTP).",
+    "authors": [
+      "Mehta Tej",
+      "Heiberger Caleb",
+      "Bai Harrison",
+      "Yuan Frank",
+      "Liddell Robert"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-24",
+    "journal": "JVIR",
+    "is_interest": true,
+    "interest_category": "hepatobiliary",
+    "summary": {
+      "title_ko": "간동맥화학색전술(TACE) 후 밀란 기준 상태 및 생존율 예측을 위한 방사체학 기반 예측 모델 연구: 후향적 머신러닝 연구",
+      "one_line": "본 연구는 간세포암(HCC) 환자의 간동맥화학색전술(TACE) 후 6개월 밀란 기준 상태, 전체 생존율(OS), 진행 기간(TTP) 예측을 위한 방사체학적 특징과 임상 변수를 결합한 머신러닝 모델을 개발하고 평가하였다.",
+      "design": "후향적 단일 센터 연구",
+      "subjects": "간세포암(HCC) 환자 428명 (생검으로 확진, TACE 시행)",
+      "intervention": "전통적인 간동맥화학색전술(TACE) 시행 후 CT, MRI 촬영 및 6개월 영상 추적 관찰",
+      "results": "방사체학적 특징을 활용한 모델은 임상 변수만 사용한 모델(Milan AUC: 0.711)보다 6개월 밀란 기준 상태 예측 정확도(AUC: 0.766-0.791)가 높았으나, 기존 밀란 기준(AUC: 0.842)보다는 낮았다. 전체 생존율(OS) 및 진행 기간(TTP) 예측에 대한 C-index는 방사체학적 특징과 임상 변수를 결합한 모델이 임상 변수만 사용한 모델보다 수치적으로 높았으나, 통계적으로 유의미한 차이는 없었다 (OS C-index: 0.647, TTP C-index: 0.571).",
+      "implication": "방사체학적 특징은 간동맥화학색전술(TACE) 후 밀란 기준 상태 예측에 도움이 될 수 있지만, 기존 밀란 기준을 대체하기는 어렵다. 생존율 예측에 대한 기여는 제한적이다.",
+      "detailed_results": "nnU-Net을 사용하여 CT (간, 리피오돌, 종양) 및 MRI (간, 종양) 구획을 분할하고 방사체학적 특징을 추출하였다. 5가지 특징 구성(모양 및 1차 특징, 임상 변수와 함께, 임상 변수와 모양 및 1차 특징 결합)을 평가하였다. 6개월 밀란 기준 상태 예측에 대한 AUC는 0.766-0.791으로 나타났으며, 임상 변수만 사용한 모델(0.711)보다 높았으나 기존 밀란 기준(0.842)보다는 낮았다. 모양 특징과 임상 변수를 결합한 모델은 전체 생존율(OS)에 대한 C-index 0.647, 진행 기간(TTP)에 대한 C-index 0.571을 보였다. 추적 기간은 6개월이었다.",
+      "critique": "본 연구의 제한점은 후향적 연구 설계로 인한 선택 편향 가능성, 단일 센터 연구로 인한 결과의 일반화 가능성 제한, 그리고 방사체학적 특징이 생존율 예측에 미치는 영향이 미미하다는 점이다. 기존 연구와 비교했을 때, 방사체학적 특징을 활용한 예측 모델이 임상 변수만 사용한 모델보다 성능이 향상될 수 있지만, 기존의 밀란 기준을 대체하기는 어렵다는 점을 확인하였다.",
+      "clinical_application": "간세포암(HCC) 환자의 간동맥화학색전술(TACE) 후 밀란 기준 상태 예측에 방사체학적 특징을 활용하여 환자 관리 전략을 개선하는 데 도움이 될 수 있다. 하지만, 생존율 예측에 대한 임상적 유용성은 제한적일 수 있으므로, 추가적인 연구가 필요하다."
+    }
+  },
+  {
+    "pmid": "43078390",
+    "doi": "10.1016/j.jvir.2026.109210",
+    "title": "Efficacy and Safety of Percutaneous Sclerotherapy using Sodium Tetradecyl Sulfate for the Primary Management of Aneurysmal Bone Cysts.",
+    "abstract": "PURPOSE: To determine the clinical and radiological effectiveness and safety of using sodium tetradecyl sulfate (STS) during percutaneous sclerotherapy for the primary treatment of aneurysmal bone cysts (ABCs). MATERIALS AND METHODS: - A retrospective data search from December 2015 to August 2023 included 23 patients with histologically proven ABCs who underwent sclerotherapy as primary management. Pre- and post- sclerotherapy imaging was obtained with images anonymized and randomized for evaluation of tumor volume and appearances as per the Royal Orthopedic Hospital scoring system. Evaluation of clinical response was determined through clinic letters. RESULTS: -There were no immediate adverse events following sclerotherapy with STS. The Pearson correlation for inter-observer agreement of radiological tumor assessment by two independent reviewers was strongly positive (p= <0.05). Over 50% tumor volume reduction was noted in 4 cases, >25%- 50% tumor volume reduction in 5 cases and failed tumor volume reduction in 10 cases. Using the ROH scoring system for radiological success, 5 cases had excellent success, 4 cases had a good outcome, 3 equivocal and 7 had a poor outcome. 71% of patients reported improved ability to carry out daily activities. All spinal ABCs had positive radiological and clinical outcomes. Surgery was not required for any of the ABCs located in the spine or sacrum. CONCLUSION: Sclerotherapy using STS is an effective and safe first-line treatment method for ABCs, particularly in the spine, where it can be used as the primary treatment method and have the potential to avoid the requirement for surgery and neurological deficit.",
+    "authors": [
+      "Joshi Anuja",
+      "Limphaibool Nattakarn",
+      "Bahl Ashwini",
+      "Teh James",
+      "De Souza Francineide Sadala",
+      "Mansour Ramy"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-24",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "성상골낭종(Aneurysmal Bone Cyst) 1차 치료를 위한 테트라데실 황산나트륨(Sodium Tetradecyl Sulfate)을 이용한 경피경화술의 유효성 및 안전성 평가",
+      "one_line": "성상골낭종 1차 치료에 테트라데실 황산나트륨(STS)을 이용한 경피경화술은 효과적이고 안전하며, 특히 척추 성상골낭종에서 수술을 피하고 신경학적 결손을 예방할 수 있는 잠재력을 가진다.",
+      "design": "후향적 연구 (Retrospective Study)",
+      "subjects": "성상골낭종 조직학적 검사 결과 확인된 환자 23명 (N=23)",
+      "intervention": "테트라데실 황산나트륨(STS)을 이용한 경피경화술 (Percutaneous Sclerotherapy using Sodium Tetradecyl Sulfate)",
+      "results": "시술 후 즉각적인 부작용은 없었으며, 방사선학적 종양 평가 간 관찰자 간 일치도 Pearson 상관계수는 강하게 양의 상관관계 (p < 0.05)를 보였다. 종양 부피 감소가 50% 이상인 경우 4례, 25%-50%인 경우 5례, 종양 부피 감소 실패인 경우 10례였다. Royal Orthopedic Hospital (ROH) scoring system을 이용한 방사선학적 성공도는 우수한 성공 5례, 양호한 결과 4례, 불확실 3례, 불량한 결과 7례로 나타났다. 환자의 71%가 일상생활 활동 능력 향상을 보고했으며, 모든 척추 성상골낭종에서 방사선학적 및 임상적 호전을 보였다. 척추 또는 천골에 위치한 성상골낭종의 경우 수술이 필요 없었다.",
+      "implication": "테트라데실 황산나트륨(STS)을 이용한 경피경화술은 성상골낭종, 특히 척추 성상골낭종의 1차 치료법으로 효과적이고 안전하며, 수술 필요성을 줄이고 신경학적 결손을 예방할 수 있는 잠재력을 가진다."
+    }
+  },
+  {
+    "pmid": "43078389",
+    "doi": "10.1016/j.jvir.2026.109211",
+    "title": "Variceal Embolization Combined With Partial Splenic Embolization for Recurrent Variceal Bleeding in Cavernous Transformation of the Portal Vein: A Retrospective Cohort Study.",
+    "abstract": "OBJECTIVES: To evaluate the safety and efficacy of variceal embolization (VE) combined with partial splenic embolization (PSE) for recurrent variceal bleeding in patients with cavernous transformation of the portal vein (CTPV) who were not candidates for transjugular intrahepatic portosystemic shunt (TIPS). METHODS: This single-center retrospective cohort study included consecutive patients with CTPV and recurrent gastroesophageal variceal bleeding who underwent VE plus PSE between January 2020 and August 2024. The primary effectiveness endpoint was variceal rebleeding. Secondary endpoints included non-variceal rebleeding, new or worsening ascites, overt hepatic encephalopathy, changes in liver function, and survival time. Safety was assessed by procedure-related complications. Kaplan-Meier analysis was used to evaluate variceal rebleeding and survival. RESULTS: Twenty-three patients were included, all had noncirrhotic CTPV (100%). Median follow-up was 825 days. Ten patients (43.5%) presented with acute bleeding; bleeding was controlled in all (immediate hemostasis rate, 100%). During follow-up, 11 patients (47.8%) experienced variceal rebleeding, with a median time to rebleeding of 217 days. New or worsening ascites occurred in 2 patients (8.7%). Two patients (8.7%) died. Liver function remained stable, with a significant increase in albumin levels at 1 year (P = .032). No major procedure-related complications were observed. CONCLUSIONS: VE combined with PSE was feasible and demonstrated an acceptable safety profile in patients with CTPV and recurrent variceal bleeding who were not candidates for TIPS, and it may represent a treatment option in selected high-risk patients.",
+    "authors": [
+      "Yang Yu",
+      "Yuan Xulong",
+      "Niu Jing",
+      "Xu Jiao",
+      "Duan Qi",
+      "Zhang Xiao'e",
+      "Tie Jun"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-24",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "간문맥동혈전증 환자의 재발성 식도정맥 출혈에 대한 정맥혈전색전술(VE)과 부분 비장동맥색전술(PSE) 병행 효과: 후향적 코호트 연구",
+      "one_line": "간문맥동혈전증 환자의 재발성 식도정맥 출혈에 대해 정맥혈전색전술(VE)과 부분 비장동맥색전술(PSE) 병행 시 안전하고 효과적인 치료 옵션이 될 수 있음을 시사합니다.",
+      "design": "후향적 코호트 연구 (Retrospective Cohort Study)",
+      "subjects": "간문맥동혈전증(CTPV)으로 인한 재발성 위식도정맥 출혈 환자, N=23",
+      "intervention": "정맥혈전색전술(VE)과 부분 비장동맥색전술(PSE) 병행",
+      "results": "중앙 추적 기간은 825일이었으며, 10명의 환자(43.5%)는 급성 출혈을 보였고, 모든 환자에서 즉각적인 지혈(100%)이 이루어졌습니다. 추적 기간 동안 11명의 환자(47.8%)에서 식도정맥 재출혈이 발생했으며, 재출혈까지의 중간 시간은 217일이었습니다. 새로운 또는 악화된 복수(ascites)는 2명(8.7%)에서 발생했으며, 2명(8.7%)이 사망했습니다. 간 기능은 안정적이었으며, 1년 후 알부민 수치가 유의하게 증가했습니다(P = .032). 주요 시술 관련 합병증은 관찰되지 않았습니다.",
+      "implication": "간문맥동혈전증 환자 중 TIPS(transjugular intrahepatic portosystemic shunt) 적용이 어려운 고위험군에서 정맥혈전색전술(VE)과 부분 비장동맥색전술(PSE) 병행은 안전하고 효과적인 치료 옵션이 될 수 있습니다."
+    }
+  },
+  {
+    "pmid": "43078388",
+    "doi": "10.1016/j.jvir.2026.109209",
+    "title": "Evolving Embolization Strategy for Congenital Renal Arteriovenous Malformations from Feeder-Oriented to Venous-Oriented Approaches: A 15-Year Single-Center Outcome Analysis.",
+    "abstract": "PURPOSE: To evaluate embolization outcomes for congenital renal arteriovenous malformations (AVMs) and the impact of an evolving angiographic classification-guided strategy on renal parenchymal preservation. MATERIALS AND METHODS: This retrospective single-center study included 29 patients (33 sessions; 25 women; mean age, 52.0 ± 11.8 years) treated between 2010 and 2025. AVMs were categorized according to Do's angiographic classification. For type I AVMs, treatment transitioned from transarterial coils to through-and-through vascular plug embolization. For type IIIb AVMs, selective feeder angiography identified common venous targets for transvenous embolization. RESULTS: AVMs comprised type I (n = 8), type II (n =10), and type IIIb (n =11). Complete devascularization was achieved in 25 patients (86.2%) after one session and all 29 after a second session, yielding 100% final technical success. Clinical success was achieved in all 28 patients with available clinical follow-up (100%), with no recurrence over a mean of 23.9 months. Renal parenchymal infarction occurred in 18 of 20 sessions (90.0%) involving transarterial access (TA alone or TA+TV; mean infarcted area, 22.7%; range, 5-50%) versus none after transvenous, direct percutaenous, or through-and-through approaches. All 4 type I AVMs treated with the through-and-through vascular plug embolization were occluded without infarction. Overall renal function remained stable. Mild adverse events (SIR grade 1) occurred in 5 patients (17.2%), with no adverse events of SIR grade 2 or higher. CONCLUSIONS: Classification-guided selection of embolization strategies based on AVM architecture and venous anatomy may reduce renal parenchymal injury while preserving treatment efficacy.",
+    "authors": [
+      "Seo Jeong Min",
+      "Lee Sang Yub",
+      "Park Kwang Bo",
+      "Do Young Soo",
+      "Oh Chang Hoon",
+      "Yang Woo Jin",
+      "Cho Sung Ki",
+      "Shin Sung Wook",
+      "Park Hong Suk"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-24",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "선천성 신장 동맥-정맥 기형(AVM)의 색전술 전략 변화: 급원 중심 접근에서 정맥 중심 접근으로 - 15년 단일 기관 결과 분석",
+      "one_line": "본 연구는 선천성 신장 동맥-정맥 기형(AVM) 색전술 시 혈관 분류에 따른 전략 변화가 신장 조직 손상을 줄이는 데 효과적임을 보여줍니다.",
+      "design": "후향적 단일 기관 연구",
+      "subjects": "29명 (33회 시술, 여성 25명, 평균 연령 52.0 ± 11.8세)",
+      "intervention": "동맥-정맥 기형(AVM)의 색전술 전략 변화: 1형 AVM은 급원 중심의 동맥 코일 색전술에서 정맥 중심의 투과형 혈관 플러그 색전술로, 3b형 AVM은 선택적 급원 혈관 조영술을 통한 공통 정맥 표적을 이용한 정맥 색전술로 전환.",
+      "results": "AVM은 1형(n=8), 2형(n=10), 3b형(n=11)으로 분류되었습니다. 1회 시술 후 완전한 혈액 공급 차단은 25명(86.2%)에서 달성되었고, 2회 시술 후 29명 모두에서 100%의 최종 기술적 성공률을 보였습니다. 임상적 성공률은 추적 관찰이 가능한 28명 중 100%였으며, 평균 23.9개월 동안 재발이 없었습니다. 동맥 접근을 이용한 시술(TA alone 또는 TA+TV) 20회 중 18회(90.0%)에서 신장 조직 괴사가 발생했으며, 괴사 면적의 평균은 22.7% (5-50%)였습니다. 투과형 혈관 플러그 색전술을 이용한 4명의 1형 AVM은 모두 괴사 없이 막혔습니다. 전체적인 신장 기능은 안정적이었으며, 경미한 부작용(SIR grade 1)은 5명(17.2%)에서 발생했습니다. SIR grade 2 이상의 부작용은 없었습니다.",
+      "implication": "혈관 분류에 따른 색전술 전략 선택은 치료 효과를 유지하면서 신장 조직 손상을 줄일 수 있습니다. 특히 1형 AVM의 경우, 투과형 혈관 플러그 색전술이 신장 괴사 위험을 낮추는 효과적인 방법입니다."
+    }
+  },
+  {
+    "pmid": "43072692",
+    "doi": "10.1016/j.jvir.2026.109207",
+    "title": "Percutaneous Antegrade Balloon-Push Technique for Infant Choledocholithiasis Using Transcholecystic Access.",
+    "abstract": "",
+    "authors": [
+      "Ibrahim Alrashidi",
+      "Heran Manraj K S",
+      "Hernandez Villegas Antonio Carlos",
+      "Ho Stephen"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-23",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43064344",
+    "doi": "10.1016/j.jvir.2026.109206",
+    "title": "Utilization Trends and Factors Associated with Percutaneous Cholecystostomy versus Laparoscopic Cholecystectomy for Tokyo Grade III Acute Cholecystitis.",
+    "abstract": "",
+    "authors": [
+      "Wahood Waseem",
+      "Ibrahim Tony",
+      "Narayanan Dhananjay",
+      "Hamade Mohamad",
+      "Ferreira de Souza Felipe",
+      "Shahid Muhammad Usman"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-20",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43051490",
+    "doi": "10.1016/j.jvir.2026.109203",
+    "title": "Safety and Feasibility of Percutaneous Microwave Ablation of Liver Tumors in Patients with Presumed Colonized Biliary Systems: A Single-Institution Retrospective Study.",
+    "abstract": "PURPOSE: To evaluate the safety and feasibility of percutaneous microwave ablation of liver tumors in patients with prior biliary intervention. We hypothesized that microwave ablation could be performed in this population with an acceptable rate of infectious adverse events (AEs), despite the loss of a competent sphincter of Oddi. MATERIALS AND METHODS: This retrospective study examined all patients at a single institution who underwent liver microwave ablation following a prior biliary intervention resulting in an incompetent or absent sphincter of Oddi. Baseline patient and procedure characteristics, and the prevalence and management of any subsequent infectious AEs, were reviewed. RESULTS: A total of 44 microwave ablation sessions were performed in 24 patients targeting 64 lesions. The technical success rate was 100%. Postprocedural oral antibiotics were prescribed after 36 of 44 sessions. Four hepatic abscesses and one case of cholangitic sepsis occurred after ablation, representing 11.4% of ablation sessions (5 of 44) and 20.8% of patients (5 of 24). All infections were successfully treated. Median overall survival for the entire cohort was 33.5 months. No patient or procedure factor was significantly associated with infectious AEs. Streptococcus viridans, a rarely reported organism in this setting, was isolated from 60% (3 of 5) of patients who developed infectious AEs. CONCLUSION: Microwave ablation was feasible in patients with prior biliary intervention, with high technical success and a higher but acceptable risk of infectious AEs, all of which were successfully treated. These findings support microwave ablation as a valuable modality in this patient population.",
+    "authors": [
+      "Hui James Z",
+      "Raman Steven S",
+      "Keshavarz Pedram",
+      "Mohammadigoldar Zahra",
+      "Kim Daniel H",
+      "McWilliams Justin P",
+      "Lu David S"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-18",
+    "journal": "JVIR",
+    "is_interest": true,
+    "interest_category": "nonvascular",
+    "summary": {
+      "title_ko": "선행 담도 시술 병력이 있는 환자의 간 종양 경피적 마이크로파 열치료의 안전성과 타당성: 단일 기관 후향적 연구",
+      "one_line": "선행 담도 시술 병력이 있는 환자에서 경피적 마이크로파 열치료는 높은 기술적 성공률과 감염성 부작용 위험을 동반하지만, 성공적으로 치료 가능하며 유용한 치료 옵션이 될 수 있다.",
+      "design": "후향적 연구 (Retrospective Study)",
+      "subjects": "총 24명의 환자, 44회 마이크로파 열치료 세션 (64개의 병변)",
+      "intervention": "경피적 마이크로파 열치료 (Percutaneous Microwave Ablation, P-MWA)",
+      "results": "기술적 성공률 100%, 전체 생존 중앙값 33.5개월, 감염성 부작용 발생률 11.4% (44회 세션 중 5회), 20.8% (24명 환자 중 5명). *Streptococcus viridans*가 감염성 부작용 환자의 60% (5명 중 3명)에서 분리됨.",
+      "implication": "선행 담도 시술 병력이 있는 환자에서 간 종양 치료를 위한 경피적 마이크로파 열치료의 안전성과 유용성을 확인했다.",
+      "detailed_results": "44회 마이크로파 열치료 세션 중 36회에서 시술 후 경구 항생제를 투여했다. 간농양 4건, 담낭염성 패혈증 1건이 발생했으며, 모든 감염은 성공적으로 치료되었다. 전체 환자군에서 전체 생존 중앙값은 33.5개월이었다. 환자 또는 시술 관련 요인이 감염성 부작용과 유의미하게 관련이 없었다. 분리된 세균 중 *Streptococcus viridans*는 이 환경에서 드물게 보고되는 균주이다.",
+      "critique": "본 연구의 제한점은 단일 기관에서 후향적으로 데이터를 수집했다는 점이다. 또한, 감염성 부작용의 원인에 대한 심층적인 분석이 부족하며, 장기적인 추적 관찰 데이터가 필요하다. 기존 연구에서 경피적 마이크로파 열치료의 효과와 안전성을 평가했지만, 선행 담도 시술 병력이 있는 환자에 대한 데이터는 제한적이었다. 본 연구는 이러한 부분을 보완했다.",
+      "clinical_application": "선행 담도 시술 병력이 있는 환자에서 간 종양 치료를 위한 경피적 마이크로파 열치료를 고려할 수 있으며, 감염 예방을 위해 적절한 항생제 사용을 고려해야 한다. 특히 *Streptococcus viridans* 감염 가능성을 염두에 두고 진단 및 치료해야 한다."
+    }
+  },
+  {
+    "pmid": "43051489",
+    "doi": "10.1016/j.jvir.2026.109204",
+    "title": "Microwave Ablation in the Colonized Biliary Tree: Revisiting Liver Thermal Ablation in Patients With Altered Biliary Anatomy.",
+    "abstract": "",
+    "authors": [
+      "Arellano Ronald S"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-18",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43051488",
+    "doi": "10.1016/j.jvir.2026.109205",
+    "title": "Intraoperative Collapse of Partially Deployed SpineJack Implants During Kyphoplasty of Severely Compressed Vertebral Bodies.",
+    "abstract": "",
+    "authors": [
+      "Shen Daniel",
+      "Abboud Salim"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-18",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43044912",
+    "doi": "10.1016/j.jvir.2026.109201",
+    "title": "Variation in Inferior Vena Cava Filter Retrieval Across U.S. Veterans Health Administration Facilities.",
+    "abstract": "PURPOSE: Inferior vena cava (IVC) filters prevent pulmonary embolism (PE) in patients unable to receive anticoagulation but require prompt retrieval once protection is no longer needed. Despite national safety advisories and multidisciplinary guidelines, IVC filter retrieval remains low in the United States. How much variation underlies low retrieval across Veterans Affairs (VA) facilities has not been studied. MATERIALS AND METHODS: This retrospective longitudinal cohort study included Veterans who underwent IVC filter implantation at VA facilities between 2016 and 2023. Veterans who died within 90 days of implantation or lacked 1 year of follow-up were excluded. IVC filter implantation and retrieval were identified using procedure codes in the VA Corporate Data Warehouse. A multivariable Bayesian mixed-effects model estimated risk-adjusted retrieval rates across facilities. Logistic regression was performed to identify specific patient- and facility-level factors associated with non-retrieval. RESULTS: Among 3,670 Veterans (median age 69 years; 95.9% male), retrieval occurred in 10.5% within 90 days, 22.2% within 1 year, and 24.7% overall. Risk-adjusted 1-year retrieval varied widely across facilities: 0-60%. Older veteran age (> 75 years), facility academic affiliation, and Southern census region were associated with lower retrieval, whereas implantation at higher-complexity facilities and pre-COVID years were associated with higher retrieval. CONCLUSIONS: IVC filter retrieval rates among Veterans remain low but exceed those reported in non-VA Medicare cohorts. Substantial inter-facility variation highlights opportunities to standardize structured device surveillance, with clear responsibility for follow-up.",
+    "authors": [
+      "Trivedi Premal",
+      "Wells Kevin",
+      "Puello Baron Maria",
+      "Lindquist Jonathan",
+      "Bai Harrison",
+      "Ryu Robert",
+      "Ho P Michael"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-17",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "미국 퇴역군 보건청 시설별 하대정맥필터 회수율 변이 연구",
+      "one_line": "미국 퇴역군 보건청 시설에서 하대정맥필터(IVC filter) 회수율이 낮으며, 시설 간 회수율 변이가 매우 큰 것으로 나타났습니다.",
+      "design": "후향적 롱지투디널 코호트 연구(Retrospective Longitudinal Cohort Study)",
+      "subjects": "대상: 2016년-2023년 사이 퇴역군 보건청 시설에서 하대정맥필터(IVC filter) 이식술을 받은 퇴역군 환자, N=3,670 (중앙 연령 69세, 남성 95.9%)",
+      "intervention": "하대정맥필터(IVC filter) 이식술 및 회수술 (하대정맥화학색전술(TACE)은 언급되지 않음)",
+      "results": "90일 이내 회수율 10.5%, 1년 이내 회수율 22.2%, 전체 회수율 24.7%. 시설별 위험조정된 1년 회수율은 0-60%로 큰 변이를 보임. 75세 이상 고령 퇴역군, 시설의 학술적 연관성, 남부 인구 통계 지역은 회수율을 낮추는 요인으로, 고난이도 시설에서의 이식술 및 코로나19 이전 시기는 회수율을 높이는 요인으로 확인되었습니다.",
+      "implication": "하대정맥필터(IVC filter) 회수율을 높이기 위해 시설 간 표준화된 장비 감시 시스템 구축 및 추적 관리 책임 명확화가 필요합니다. 퇴역군 보건청 시설의 회수율은 일반 Medicare 환자군보다 높지만, 여전히 개선의 여지가 있습니다."
+    }
+  },
+  {
+    "pmid": "43044911",
+    "doi": "10.1016/j.jvir.2026.109202",
+    "title": "Aspiration Thrombectomy Versus Catheter-Directed Thrombolysis for Acute Limb Ischemia: A Single-Center Retrospective Observational Comparison Study.",
+    "abstract": "PURPOSE: To compare aspiration thrombectomy (AT) to catheter-directed thrombolysis (CDT) for the management of lower extremity acute limb ischemia. MATERIALS AND METHODS: This single-center retrospective study evaluated patients treated from September 2016 through December 2023. Of 303 patients screened, 110 met inclusion criteria with 54 included within the AT cohort and 56 within the CDT cohort. The primary endpoint was limb salvage at 1 month. Secondary endpoints included technical success, limb salvage, primary patency, and secondary patency. Outcomes were reported through 1 year. RESULTS: Limb salvage at 1 month was achieved in 89% of AT patients and 88% of CDT patients. Technical success was achieved in 98% of AT cases and 89% of CDT cases (P = 0.113). No significant difference in survival was noted for all unweighted limb salvage, primary patency, and secondary patency measures. Procedure time and ICU length of stay were significantly shorter in the AT cohort (114 ± 61 versus 150 ± 70 minutes, P = 0.005; median ICU length of stay, 0 versus 1 days, P < 0.001). Thirty-day adverse events did not significantly differ between cohorts. CONCLUSION: Unadjusted comparisons identified no statistically significant differences in limb salvage rates through 12 months with no significant differences in technical success, thirty-day adverse event rates, primary patency, or secondary patency compared to CDT. Aspiration thrombectomy was associated with shorter procedure time and median ICU length of stay. Results should be interpreted as hypothesis generating and future, prospective studies are needed to further compare these treatment modalities.",
+    "authors": [
+      "Baker Joshua M",
+      "Singh Parnavi",
+      "Torralbas Fitz Sergio J",
+      "Perrin Emery",
+      "Leal Sebastian",
+      "Hariharan Varun",
+      "Harbaugh David",
+      "Anyanwu Chikamuche",
+      "Powell Alex",
+      "Peña Constantino",
+      "Mora Ronald",
+      "Garcia Daniela Garcia",
+      "Geronemus Adam",
+      "Gandhi Ripal",
+      "Schiro Brian J"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-17",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "급성 사지 허혈에서 흡인 혈전술(Aspiration Thrombectomy) 대 혈관경 색전 용해술(Catheter-Directed Thrombolysis): 단일 센터 후향적 관찰 연구",
+      "one_line": "급성 사지 허혈 환자를 대상으로 흡인 혈전술과 혈관경 색전 용해술을 비교한 결과, 1개월 팔다리 구조물 보존율에는 차이가 없었으며 흡인 혈전술군에서 시술 시간과 중환자실(ICU) 재원 기간이 유의미하게 짧았다.",
+      "design": "후향적 관찰 연구",
+      "subjects": "대상: 303명 선별, 110명 포함 (흡인 혈전술군 54명, 혈관경 색전 용해술군 56명)",
+      "intervention": "흡인 혈전술(AT) vs. 혈관경 색전 용해술(CDT)",
+      "results": "1개월 팔다리 구조물 보존율: AT군 89%, CDT군 88%. 기술적 성공률: AT군 98%, CDT군 89% (P = 0.113). 1년 팔다리 구조물 보존율, 1차 개통률, 2차 개통률에 유의미한 차이 없음. 시술 시간: AT군 114 ± 61분 vs. CDT군 150 ± 70분 (P = 0.005). 중환자실(ICU) 재원 기간: AT군 중앙값 0일 vs. CDT군 중앙값 1일 (P < 0.001). 30일 이상 발생 사건은 두 군 간에 유의미한 차이가 없었다.",
+      "implication": "흡인 혈전술은 혈관경 색전 용해술에 비해 시술 시간과 중환자실(ICU) 재원 기간을 단축시킬 수 있지만, 팔다리 구조물 보존율에는 유의미한 차이가 없다. 본 연구는 가설 생성의 기초 자료로 활용될 수 있으며, 향후 전향적 연구를 통해 두 치료법을 비교하는 것이 필요하다."
+    }
+  },
+  {
+    "pmid": "43039217",
+    "doi": "10.1016/j.jvir.2026.109195",
+    "title": "Tract Sealing in Percutaneous Liver Biopsy: A Systematic Review of Comparative and Single-Arm Studies.",
+    "abstract": "PURPOSE: To compare bleeding-related adverse events after percutaneous liver biopsy with and without tract sealing, separating clinical outcomes from randomized evidence on a surrogate endpoint. MATERIALS AND METHODS: Systematic review following PRISMA 2020 guidelines. Five databases were searched (2000 to August 2026) for percutaneous liver biopsy with tract sealing by any agent or energy. Adverse events were graded on the Society of Interventional Radiology scale as mild (grade 1) or moderate to fatal (grades 2 to 5). Comparative data were pooled using random-effects models, with the Peto method for major bleeding. Risk of bias was assessed with RoB 2 and ROBINS-I. RESULTS: Twenty-two studies reporting 4,560 liver biopsy procedures were included. Two retrospective studies compared sealing with no sealing on clinically defined outcomes. Overall bleeding-related adverse events did not differ (OR 0.52; 95% CI 0.13-2.17; P = .370), whereas major bleeding was less frequent with sealing (Peto OR 0.09; 95% CI 0.02-0.42; P = .002; absolute risk difference 3.3%). Two randomized trials favored sealing on a Doppler surrogate but not on clinically significant bleeding. Major bleeding in single-arm cohorts ranged from 0% to 2.2%. Three studies comparing plugged percutaneous with transjugular biopsy allocated patients with worse coagulation indices to the transjugular arm. CONCLUSION: Tract sealing was associated with fewer major bleeding-related adverse events but not fewer events overall. The evidence supports selective use in patients with identifiable bleeding risk but does not establish benefit in unselected low-risk patients.",
+    "authors": [
+      "Kyle Eimear T",
+      "Sweeney Kevin J",
+      "O'Sullivan Niall J",
+      "Temperley Hugo C",
+      "Mac Curtain Benjamin M",
+      "Sheahan Kevin P"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "경피적 간 생검 시 통로 봉합술에 대한 비교 및 단일군 연구의 체계적 검토",
+      "one_line": "경피적 간 생검 시 통로 봉합술은 중대 출혈을 감소시키지만 전체 출혈 관련 부작용은 감소시키지 않으며, 출혈 위험이 있는 환자에게 선택적으로 사용하는 것이 타당하다.",
+      "design": "체계적 검토 (PRISMA 2020 가이드라인 준수)",
+      "subjects": "22편의 연구, 총 4,560례의 간 생검 시술",
+      "intervention": "통로 봉합술 (any agent or energy) 시행 여부 비교 (봉합술 시행군 vs. 봉합술 미시행군)",
+      "results": "전체 출혈 관련 부작용은 봉합술 시행군과 미시행군 간에 차이가 없었음 (OR 0.52; 95% CI 0.13-2.17; P = .370). 하지만 중대 출혈은 봉합술 시행군에서 더 적었음 (Peto OR 0.09; 95% CI 0.02-0.42; P = .002; 절대 위험 차이 3.3%). 단일군 연구에서 중대 출혈 발생률은 0%에서 2.2% 사이로 보고됨.",
+      "implication": "통로 봉합술은 식별 가능한 출혈 위험이 있는 환자에게 선택적으로 사용하는 것이 타당하며, 무작위로 선별된 저위험군 환자에게는 효과를 입증하지 못한다."
+    }
+  },
+  {
+    "pmid": "43039216",
+    "doi": "10.1016/j.jvir.2026.109194",
+    "title": "Vertebral Augmentation for Osteoporotic Compression Fractures: Umbrella Review of Adjacent Vertebral Fracture Incidence and Risk Factors.",
+    "abstract": "PURPOSE: To determine whether vertebral augmentation (VA) increases adjacent vertebral fracture (AVF) risk compared with conservative treatment and identify potential risk factors. MATERIALS AND METHODS: PubMed, EMBASE, EBSCOhost, ScienceDirect, and Scopus were searched for systematic reviews and meta-analyses published between 2014 and 2025 evaluating AVFs following VA for osteoporotic vertebral compression fractures (OVCFs) [PROSPERO: CRD420251079382]. Methodological quality, evidence overlap, and certainty were assessed using AMSTAR-2, corrected covered area (CCA) and weighted CCA (wCCA), and an adapted GRADE framework, respectively. Narrative synthesis followed SWiM due to clinical and methodological heterogeneity. Reporting followed PRIOR and PRISMA 2020 guidance. RESULTS: Nine systematic reviews and meta-analyses were included. AMSTAR-2 confidence was low in 5/9 and critically low in 4/9 reviews. All 13 GRADE-assessed outcomes had low or very low certainty. Evidence overlap was 5.88% by CCA and 4.66% by wCCA. One review reported a pooled single-arm AVF incidence of approximately 14%, while other reviews reported incidences of 8%-18%. Comparative findings were heterogeneous, with increased, decreased, or no significant difference in AVF risk following VA versus conservative treatment. Lower bone mineral density, female sex, cement leakage, cement volume, and inadequate anti-osteoporosis treatment were reported as potential risk factors, although associations varied and were not consistently specific to adjacent-level fractures. CONCLUSION: Current evidence does not consistently demonstrate increased AVF risk following VA compared with conservative treatment. Heterogeneity, methodological limitations, and low to very low certainty limit definitive conclusions. Standardized fracture definitions, reporting of procedural factors and osteoporosis treatment, and adequately powered prospective studies are required.",
+    "authors": [
+      "Cuschieri Andrea",
+      "Grech Reuben"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "골다공증성 척추 압박 골절에 대한 척추 보강술 후 인접 척추 골절 발생률 및 위험 요인에 대한 종합적 검토",
+      "one_line": "골다공증성 척추 압박 골절 환자에서 척추 보강술(Vertebral Augmentation, VA)이 보존적 치료에 비해 인접 척추 골절(Adjacent Vertebral Fracture, AVF) 위험을 증가시키는지 여부에 대한 종합적 검토 결과, 현재까지의 증거는 일관되지 않으며, 추가 연구가 필요하다.",
+      "design": "메타분석 (Systematic Review and Meta-analysis)",
+      "subjects": "9개의 체계적 검토 및 메타분석 (총 대상자 수 정보는 논문에 명시되지 않음)",
+      "intervention": "척추 보강술(Vertebral Augmentation, VA) vs. 보존적 치료",
+      "results": "척추 보강술 후 인접 척추 골절 발생률은 단일 연구에서 약 14%로 보고되었으며, 다른 연구에서는 8%-18%로 보고됨. 척추 보강술과 보존적 치료를 비교한 결과는 매우 다양했으며, 척추 보강술군에서 인접 척추 골절 위험이 증가하기도 하고 감소하기도 하며, 차이가 없기도 함. 잠재적 위험 요인으로는 골밀도(Bone Mineral Density, BMD)가 낮음, 여성, 시멘트 누출(Cement Leakage), 시멘트 용량(Cement Volume), 부적절한 골다공증 치료 등이 보고되었으나, 이러한 연관성은 일관되지 않음. CCA (Corrected Covered Area)는 5.88%, wCCA (weighted CCA)는 4.66%로 증거 중복이 확인됨.",
+      "implication": "현재까지의 증거는 척추 보강술이 보존적 치료에 비해 인접 척추 골절 위험을 증가시킨다는 것을 일관되게 입증하지 못함. 연구 방법론적 한계, 낮은 증거 신뢰도 등으로 인해 명확한 결론을 내리기 어려움. 표준화된 골절 정의, 시술 관련 요인 및 골다공증 치료에 대한 보고, 충분한 규모의 전향적 연구가 필요함."
+    }
+  },
+  {
+    "pmid": "43033905",
+    "doi": "10.1016/j.jvir.2026.109200",
+    "title": "Incidence of fractures after cryoablation of sclerotic or mixed-type metastases in the spine and pelvis without concurrent consolidation.",
+    "abstract": "PURPOSE: To evaluate the incidence of secondary fractures after cryoablation of sclerotic or mixed-type metastases in the spine and pelvis without concurrent consolidation, and to identify associated risk factors. MATERIALS AND METHODS: A retrospective single-center analysis of 66 sclerotic or mixed-type metastases in the vertebral column or pelvis in 55 patients (median age 59 years, 45% men) treated with percutaneous cryoablation without simultaneous consolidation between 2018 and 2026 was performed. Follow-up cross-sectional imaging was assessed for evidence of fracture, and univariable logistic regression analysis was performed to identify patient-specific, procedural and radiographic characteristics associated with fracture occurrence. Candidate cut-offs were explored by ROC analysis. RESULTS: Over a median follow-up of 13 months, six fractures (9%) occurred in the treated area after a mean delay of 4.7 months (range 1-9 months). Five of six patients (83%) were symptomatic, and 4/6 (67%) required subsequent consolidation. Metastasis size (OR=1.32 per cm increase, 95% CI 1.01-1.75; p=0.046) and the number of cryoprobes (OR=2.93, CI 1.61-6.49; p<0.001) were significantly associated with fracture occurrence. In a sensitivity analysis restricted to one lesion per patient, the association with cryoprobe number remained robust, whereas that with size was attenuated. Exploratory cut-offs were 4 cryoprobes (AUC 0.846) and 5.8 cm (0.749). CONCLUSION: Isolated cryoablation of sclerotic or mixed-type metastases in the spine and pelvis carries an estimated fracture risk of ∼9%, increasing with metastasis size and the number of cryoprobes used. These findings may aid risk stratification and help to identify which patients could benefit from additional consolidation.",
+    "authors": [
+      "Steffen Dominik A",
+      "Mandolini Matilde",
+      "Orkut Sinan",
+      "Gangi Afshin",
+      "Cazzato Roberto L"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-14",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "척추 및 골반의 경화성 또는 혼합형 전이 병변에 동시 고정술 없이 냉동 치료 후 골절 발생률",
+      "one_line": "본 연구는 경화성 또는 혼합형 전이 병변에 냉동 치료를 시행한 환자에서 골절 발생률이 약 9%이며, 전이 병변의 크기와 냉동 프로브의 수가 골절 발생과 유의미하게 관련되어 있음을 확인했습니다.",
+      "design": "후향적 단일 센터 분석 (Retrospective single-center analysis)",
+      "subjects": "55명의 환자 (중앙값 59세, 남성 45%)에서 척추 또는 골반의 66개의 경화성 또는 혼합형 전이 병변 (N=66)",
+      "intervention": "경피적 냉동 치료 (Percutaneous cryoablation) (동시 고정술 없이)",
+      "results": "중앙값 13개월의 추적 관찰 기간 동안, 치료 부위에서 6건 (9%)의 골절이 발생했으며, 평균 발생 시기는 4.7개월 (범위 1-9개월)이었습니다. 환자의 83%에서 증상이 나타났고, 67%에서 추가적인 고정술이 필요했습니다. 전이 병변의 크기 (OR=1.32 per cm increase, 95% CI 1.01-1.75; p=0.046) 및 냉동 프로브의 수 (OR=2.93, CI 1.61-6.49; p<0.001)가 골절 발생과 유의미한 관련성을 보였습니다. 단일 병변만 있는 환자를 대상으로 한 민감도 분석에서 냉동 프로브의 수와 관련된 연관성은 여전히 강력했지만, 크기와 관련된 연관성은 감소했습니다. 탐색적 절단값은 냉동 프로브 4개 (AUC 0.846) 및 5.8cm (0.749)였습니다.",
+      "implication": "냉동 치료는 척추 및 골반의 경화성 또는 혼합형 전이 병변에 대해 약 9%의 골절 위험을 초래하며, 전이 병변의 크기와 냉동 프로브의 수가 증가함에 따라 위험이 증가합니다. 이러한 결과는 위험 계층화에 도움이 되고, 추가적인 고정술이 필요한 환자를 식별하는 데 기여할 수 있습니다."
+    }
+  },
+  {
+    "pmid": "43033904",
+    "doi": "10.1016/j.jvir.2026.109199",
+    "title": "Additive manufacturing of MRI-compatible devices for percutaneous biopsy and ablation.",
+    "abstract": "",
+    "authors": [
+      "En Ong Edward Tien",
+      "Uei Pua"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-14",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43025630",
+    "doi": "10.1016/j.jvir.2026.109196",
+    "title": "Fluoroscopy-Only Deep Placement of Transnasal Ileus Tubes Using a Side-Hole-Assisted Dual-Guidewire Technique.",
+    "abstract": "",
+    "authors": [
+      "Zhang Xu-Dong",
+      "Guo Ya-Pan",
+      "Zhao Pu",
+      "Yin Yu",
+      "Li Zhi"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-13",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43025629",
+    "doi": "10.1016/j.jvir.2026.109197",
+    "title": "Bleomycin Electrosclerotherapy for Painful Venous Malformations: Pain and Quality-of-Life Outcomes in a Retrospective Series.",
+    "abstract": "",
+    "authors": [
+      "Brino Jacopo",
+      "Mistretta Francesco",
+      "La Delfa Benedetta",
+      "Viglione Margherita",
+      "Capobianco Arianna",
+      "Nardelli Floriana",
+      "Discalzi Andrea",
+      "Bergui Mauro"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-13",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43020463",
+    "doi": "10.1016/j.jvir.2026.109192",
+    "title": "Truncal Marginal Veins in CLOVES and PIK3CA-Related Overgrowth Spectrum: Anatomic Patterns and Potential Clinical Insights for Diagnosis and Endovascular Treatments.",
+    "abstract": "PURPOSE: To describe the anatomy, clinical features, and endovascular treatment outcomes of truncal marginal veins (TMVs) involving the chest or abdominal wall in patients with Congenital Lipomatous Overgrowth, Vascular Malformations, Epidermal nevi, and Skeletal abnormalities (CLOVES) and PIK3CA-related overgrowth spectrum (PROS). MATERIALS AND METHODS: The Vascular Anomalies Center database was retrospectively reviewed from 2008 to January 2026 to identify patients with TMVs. Imaging was reviewed for TMV diameter, origin, and insertion. Patient demographics, endovascular treatments, and follow-up data were analyzed. RESULTS: Thirty-two patients (53% male; median age 4.2 years; CLOVES [n=26], PROS [n=6]) with 44 TMVs were included. TMVs were unilateral in 20 patients and bilateral in 12. The median TMV diameter was 9.0 mm. TMVs most commonly originated from the abdominal wall (n=21), followed by the chest wall (n=9), saphenofemoral junction (n=9), and lateral marginal vein (n=5). The most common insertion site was axillary vein (n=39) followed by the abdominal wall (n=5). Thirty embolization procedures were performed in 25 patients; a single embolic agent was used in 20 procedures and multiple agents in 10. The most commonly used agents were coils (n=26) and n-butyl cyanoacrylate glue (n=9). No treatment-related adverse events occurred. Among 26 treated TMVs with imaging follow-up (median 23 months), partial recanalization occurred in two TMVs (8%), whereas 24 (92%) remained completely occluded. CONCLUSION: In this predominantly CLOVES cohort, TMVs most often arise from the abdominal wall and drain into the axillary vein, and endovascular treatment of TMVs appears safe, effective, and durable on imaging follow-up.",
+    "authors": [
+      "Al-Ani Abdallah T",
+      "Megahed Ayah",
+      "Alomari Ahmad I",
+      "Chaudry Gulraiz",
+      "Shaikh Raja",
+      "Amarneh Mohammad",
+      "Dubois Josée",
+      "Padua Horacio",
+      "Kim Kyung Rae"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-12",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "CLOVES 및 PIK3CA 관련 과성장 스펙트럼 환자의 간신맥(Truncal Marginal Veins, TMVs): 해부학적 패턴 및 진단 및 혈관내 치료를 위한 임상적 시사점",
+      "one_line": "본 연구는 CLOVES 및 PIK3CA 관련 과성장 스펙트럼 환자의 간신맥(TMVs)의 해부학적 특징과 혈관내 치료의 안전성 및 효과를 평가하여 진단 및 치료에 대한 임상적 시사점을 제시합니다.",
+      "design": "후향적 증례 연구 (Retrospective Case Study)",
+      "subjects": "32명 (남성 53%, 중간 연령 4.2세, CLOVES [n=26], PROS [n=6]), 총 44개의 간신맥(TMVs)",
+      "intervention": "간신맥(TMVs) 혈관내 색전술(Endovascular Embolization)",
+      "results": "간신맥(TMVs)은 주로 복벽(n=21)에서 기원하고 액와정맥(n=39)으로 배수되는 경향을 보이며, 중간 직경은 9.0mm였습니다. 25명의 환자에게 총 30회의 색전술이 시행되었으며, 코일(n=26)과 n-부틸 시아노아크릴레이트 접착제(n=9)가 주로 사용되었습니다. 치료 관련 부작용은 없었으며, 26개의 치료받은 간신맥(TMVs) 중 2개(8%)에서 부분 재개통이 발생했고, 24개(92%)는 완전 폐색 상태를 유지했습니다. 추적 관찰 기간은 중앙값 23개월입니다.",
+      "implication": "CLOVES 환자의 간신맥(TMVs)은 주로 복벽에서 기원하여 액와정맥으로 배수되며, 혈관내 색전술(Endovascular Embolization)은 안전하고 효과적이며 장기적으로 지속적인 폐색 효과를 나타냅니다. 이러한 지식은 진단 정확도를 높이고, 효과적인 혈관내 치료 계획을 수립하는 데 기여할 수 있습니다."
+    }
+  },
+  {
+    "pmid": "43020462",
+    "doi": "10.1016/j.jvir.2026.109189",
+    "title": "OCCLUDE: Final Results from the Prospective Multicenter Real-World Study.",
+    "abstract": "PURPOSE: To evaluate the real-world effectiveness and safety of Obsidio Conformable Embolic for vascular embolization. MATERIALS AND METHODS: OCCLUDE is a multicenter, prospective, single-arm, real-world clinical registry. Patients (n=125) from 19 centers underwent embolization with Obsidio and were followed for 1 month. The primary effectiveness endpoint was technical success, defined as occlusion of target vessel(s), confirmed by angiography or visualization of an Obsidio cast on fluoroscopy/imaging immediately post-embolization. Clinical success, a secondary endpoint, was defined as absence of target vessel bleeding within 30 days. The primary safety endpoint was freedom from major adverse events (MAEs), defined as non-target embolization meeting serious adverse event criteria, unintended target organ/soft tissue infarction, vessel perforation/injury, or catheter entrapment through 30 days. RESULTS: Indications included bleeding/hemorrhage (n=98; 78.4%), hypervascular tumor (HVT; n=19; 15.2%), and other (n=8; 6.4%). Median age was 63.0 years; 88.8% (n=111) had a single target embolized. Target arteries were renal (25.5%), non-gastrointestinal (GI) visceral (17.4%), upper GI (9.3%), extremity (3.7%), lower GI (2.5%), and other (41.6%). Among 161 embolized vessels, 38 (23.6%) received another embolic with Obsidio, with 84.2% used before Obsidio. Technical success was 100%. Clinical success was assessed in hemorrhage (n=98) and bleeding HVT (n=7) cases (n=105 total). Clinical success was 100% among 97/105 evaluable patients (0% rebleeding); 8 lacked 30-day follow-up. Freedom from MAEs was 97.4% (113/116), and no catheter entrapment occurred. CONCLUSIONS: OCCLUDE demonstrated real-world safety and effectiveness of Obsidio, achieving 100% technical and clinical success, with a low MAE rate across diverse target vessels.",
+    "authors": [
+      "Shah Ketan Y",
+      "Siskin Gary",
+      "Kumar Abhishek",
+      "Abdel Aal Ahmed Kamel",
+      "Nezami Nariman",
+      "Wu Vincent",
+      "Grilli Christopher",
+      "Gordon Andrew C",
+      "Kokabi Nima",
+      "Ushinsky Alexander",
+      "Khanna Pavan",
+      "Khan Abdul Sami",
+      "Park Peter",
+      "Ozen Merve",
+      "Johnson Guy",
+      "Ahmed Muneeb",
+      "Henseler Kevin P",
+      "Garcia-Reyes Kirema",
+      "Kozlowski Ian",
+      "Sanyal Abanti",
+      "Smolock Amanda",
+      "Patel Rahul S"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-12",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "OCCLUDE 연구: 실제 임상 환경에서의 Obsidio Conformable Embolic의 최종 결과",
+      "one_line": "Obsidio Conformable Embolic을 이용한 혈관 색전술은 실제 임상 환경에서 높은 기술적 성공률과 임상적 성공률을 보이며 안전한 것으로 나타났다.",
+      "design": "전향적 단일군 실제 임상 등록 연구 (Prospective, single-arm, real-world clinical registry)",
+      "subjects": "대상: 19개 센터 환자 125명 (n=125), 중간 연령 63.0세, 88.8% (n=111) 환자는 단일 표적 혈관 색전술 시행",
+      "intervention": "Obsidio Conformable Embolic을 이용한 혈관 색전술 (Vascular embolization with Obsidio Conformable Embolic)",
+      "results": "적응증은 출혈/지혈 (n=98; 78.4%), 과혈관 종양 (HVT; n=19; 15.2%), 기타 (n=8; 6.4%)였으며, 표적 혈관은 신혈관 (25.5%), 비위장관 내장기관 혈관 (17.4%), 상위 위장관 혈관 (9.3%), 사지 혈관 (3.7%), 하위 위장관 혈관 (2.5%), 기타 (41.6%)였음. 161개의 색전술 혈관 중 38개 (23.6%)는 Obsidio를 추가로 사용했으며, Obsidio 사용 전에 다른 색전 물질을 84.2% 사용. 기술적 성공률 100%, 임상적 성공률 (출혈/지혈 환자 98명 및 출혈 HVT 환자 7명, 총 105명 평가) 97/105명 (0% 재출혈), 주요 부작용 (MAEs) 발생률 97.4% (113/116), 카테터 포착 발생 없음.",
+      "implication": "Obsidio Conformable Embolic은 다양한 표적 혈관에서 높은 기술적 성공률과 임상적 성공률을 보이며, 낮은 부작용률을 보이는 안전한 혈관 색전술 시술로 실제 임상 환경에서 활용 가능성이 높다."
+    }
+  },
+  {
+    "pmid": "43020461",
+    "doi": "10.1016/j.jvir.2026.109190",
+    "title": "Complexity of Chronic Heel Pain in Plantar Fasciitis Embolization and Imaging Correlation.",
+    "abstract": "",
+    "authors": [
+      "Bekci Tumay",
+      "Tonkaz Mehmet"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-12",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43019940",
+    "doi": "10.1016/j.jvir.2026.109183",
+    "title": "Corrigendum.",
+    "abstract": "",
+    "authors": [],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-11",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43014615",
+    "doi": "10.1016/j.jvir.2026.109188",
+    "title": "Transcatheter Arterial Embolization for Pediatric Renal Trauma: A National Trauma Data Bank Analysis (2017-2024).",
+    "abstract": "PURPOSE: To describe pediatric renal embolization outcomes and compare transcatheter arterial embolization (TAE) with surgery and conservative management in transfused children with high-grade renal trauma. MATERIALS AND METHODS: Children younger than 18 years undergoing kidney embolization in the National Trauma Data Bank (2017-2024; n=101) were assessed using registry-based clinical-success proxies. Transfused American Association for the Surgery of Trauma (AAST) grade III-V patients were classified as TAE (n=86), therapeutic renal surgery (n=348), or conservative management (n=634). Separate propensity models supported 1:1 matching without replacement for TAE versus surgery and conservative management, exactly by grade, age band, and blunt/penetrating mechanism. Mortality included emergency department and inpatient deaths. RESULTS: Median time to embolization was 3.08 hours. Primary and secondary clinical success were 90/101 (89.1%) and 93/101 (92.1%). Under the broader composite, primary success was lower after penetrating than blunt injury (68.8% vs 92.7%; P=.016), but the renal-specific comparison was inconclusive (P=.253). TAE was used in 5.7% of transfused grade III-V injuries. In 59 TAE-surgery pairs, mortality was 6/59 (10.2%) versus 10/59 (16.9%; conditional odds ratio [cOR] 0.56, 95% CI 0.15-1.85; P=.424). In 70 TAE-conservative pairs, mortality was 7/70 (10.0%) in each arm (cOR 1.00, 95% CI 0.27-3.74; P=1.000). Measured injury and admission-year imbalance remained. CONCLUSIONS: Nearly 9 of 10 children avoided qualifying reintervention after kidney embolization. The penetrating-injury association included potentially extra-renal laparotomy and did not establish greater renal-specific embolization failure. Matched mortality comparisons were inconclusive.",
+    "authors": [
+      "Kennis Leung Ho Kit",
+      "Reddy Rohit",
+      "Matsunaga Felipe"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-11",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "소아 신장 손상에 대한 경동맥 화학색전술(TAE): 국가 외상 데이터베이스(National Trauma Data Bank) 분석 (2017-2024)",
+      "one_line": "본 연구는 국가 외상 데이터베이스를 활용하여 소아 신장 손상 환자에서 경동맥 화학색전술(TAE)의 치료 성적을 평가하고, 수술 및 보존적 치료와 비교 분석하였다.",
+      "design": "후향적 코호트 연구 (Registry-based)",
+      "subjects": "18세 미만 소아 환자 N=101 (TAE: N=86, 수술: N=348, 보존적 치료: N=634)",
+      "intervention": "경동맥 화학색전술(Transcatheter Arterial Embolization, TAE), 수술(Surgery), 보존적 치료(Conservative Management)",
+      "results": "1차 임상 성공률은 90/101 (89.1%), 2차 임상 성공률은 93/101 (92.1%)였다. 관통성 외상(penetrating injury) 환자에서 둔상성 외상(blunt injury) 환자보다 1차 성공률이 낮았으나(68.8% vs 92.7%; P=.016), 신장 특이적인 비교는 유의하지 않았다(P=.253). TAE는 AAST III-V등급의 수혈 환자의 5.7%에서 시행되었다. TAE와 수술을 1:1로 매칭한 결과, 사망률은 TAE군에서 6/59 (10.2%)였고 수술군에서 10/59 (16.9%)였으며, 조건부 오즈비(conditional odds ratio, cOR)는 0.56 (95% CI: 0.15-1.85; P=.424)였다. TAE와 보존적 치료를 1:1로 매칭한 결과, 사망률은 양 군 모두 7/70 (10.0%)였으며, 조건부 오즈비(cOR)는 1.00 (95% CI: 0.27-3.74; P=1.000)였다.",
+      "implication": "소아 신장 손상 환자의 90% 이상에서 재시술이 필요하지 않을 정도로 좋은 결과를 얻을 수 있었다. 관통성 외상 환자에서 TAE의 실패율이 높게 나타났으나, 이는 신장 외 다른 장기의 손상과 관련된 복합적인 요인일 수 있다. TAE와 수술, 보존적 치료 간의 사망률 비교는 통계적으로 유의하지 않았으며, 향후 더 많은 데이터를 확보하여 추가적인 분석이 필요하다."
+    }
+  },
+  {
+    "pmid": "42998706",
+    "doi": "10.1016/j.jvir.2026.109187",
+    "title": "Uterine Artery Embolization for Fibroids with and Without Coexistent Adenomyosis: A Large U.S. Commercial Claims Comparative Effectiveness Study.",
+    "abstract": "PURPOSE: To compare short-term safety and long-term durability of uterine artery embolization (UAE) in patients with fibroid-only disease versus those with fibroids and coexistent adenomyosis. MATERIALS AND METHODS: We conducted a retrospective comparative effectiveness study of 13,098 patients aged 30-55 years undergoing UAE, identified from the MarketScan Commercial Database (2013-2025) and stratified by fibroid-only disease versus coexistent adenomyosis identified from administrative diagnosis codes. 30-day major adverse events (MAE) were compared using inverse probability of treatment weighted (IPTW) logistic regression. Long-term durability was evaluated through time-to-event analyses for any reintervention and for hysterectomy using IPTW-weighted Cox regression. RESULTS: No statistically significant difference in 30-day MAE was observed between cohorts (adjusted odds ratio 1.20; 95% CI 0.88-1.64; p = 0.24). Patients with coexistent fibroids and adenomyosis faced a higher hazard of hysterectomy (HR = 1.41; 95% CI 1.15-1.74, p = 0.001) and a borderline higher hazard of any reintervention (HR = 1.21; 95% CI 1.00-1.47, p = 0.046) compared with fibroids alone; only the hysterectomy association remained significant in all sensitivity analyses. At five years, the cumulative incidence of hysterectomy was 20.5% versus 13.9%, an absolute difference of 6.6 percentage points. CONCLUSION: No statistically significant difference in 30-day major adverse events was observed between groups. Coexistent adenomyosis was associated with a higher long-term hazard of hysterectomy, with a borderline association for any reintervention; estimates beyond five years are limited by short median follow-up and fewer patients remaining at risk.",
+    "authors": [
+      "Mabud Tarub S",
+      "Caldwell Blake",
+      "Xiao Jaclyn",
+      "Sarkar Debkumar",
+      "Reis Stephen",
+      "Kang Stella"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-07",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "자궁근종 및 동반성 자궁내막증 환자에서의 자궁동맥색전술(UAE)의 안전성과 장기적인 효과 비교 연구: 미국 상업 보험 데이터 기반의 효과성 연구",
+      "one_line": "자궁근종 단독 환자와 동반성 자궁내막증 환자를 대상으로 자궁동맥색전술(UAE)을 시행했을 때, 단기 안전성에는 차이가 없었으나 장기적으로는 동반성 자궁내막증 환자에서 자궁적출술(hysterectomy)의 위험이 증가하는 것으로 나타났다.",
+      "design": "후향적 비교 효과성 연구 (Retrospective comparative effectiveness study)",
+      "subjects": "30-55세 여성 환자 13,098명 (MarketScan Commercial Database, 2013-2025)",
+      "intervention": "자궁동맥색전술(Uterine Artery Embolization, UAE)",
+      "results": "30일 주요 악영향 발생률(Major Adverse Events, MAE)은 두 그룹 간에 통계적으로 유의한 차이가 없었음 (조정된 odds ratio 1.20; 95% CI 0.88-1.64; p = 0.24). 자궁내막증 동반 환자는 자궁적출술(hysterectomy)의 위험도가 유의하게 높았음 (HR = 1.41; 95% CI 1.15-1.74, p = 0.001). 재시술(reintervention)의 위험도 역시 경계선상으로 높았음 (HR = 1.21; 95% CI 1.00-1.47, p = 0.046). 5년 시점에서 자궁적출술(hysterectomy)의 누적 발생률은 자궁내막증 동반 환자에서 20.5%였고, 자궁근종 단독 환자에서는 13.9%로, 6.6%p의 절대적인 차이를 보였다.",
+      "implication": "자궁동맥색전술(UAE)은 자궁근종 단독 환자에게 안전하지만, 동반성 자궁내막증이 있는 환자에서는 장기적인 관점에서 자궁적출술(hysterectomy)의 위험을 고려해야 한다. 5년 이상의 장기적인 효과는 추적 관찰 기간이 짧고 위험에 남아있는 환자 수가 적어 제한적이다."
+    }
+  },
+  {
+    "pmid": "42994523",
+    "doi": "10.1016/j.jvir.2026.109185",
+    "title": "AngioSeg: Automated Hepatic Angiosome Segmentation on Cone-Beam CT for Yttrium-90 Radioembolization Dosimetry.",
+    "abstract": "Accurate dosimetry planning in Yttrium-90 (Y-90) radioembolization (SIRT) requires accurate estimation of the tissue volume receiving microsphere deposition. The angiosome, defined as the tissue territory perfused by a selected feeding artery, serves as a practical patient-specific surrogate for this volume. However, acquiring true angiosome volume requires manual segmentation of cone-beam CT (CBCT), which is impractical intraoperatively. Thus, the present study trained a self-configuring nnU-Net (AngioSeg) to automate angiosome segmentation. Fifty CBCT scans were manually annotated and validated across 2D, 3D full-resolution, and ensemble configurations, assessed by Dice similarity coefficient (DSC), 95th-percentile Hausdorff distance, and volume agreement. The 3D model performed best, with a mean DSC of 0.88 and a median HD95 of 4.18 mm, achieving non-inferiority to human inter-rater agreement. The mean absolute volume difference was 6.10 mL. AngioSeg segments the angiosome at the level of a human rater, supporting eventual personalized intraoperative dosimetry in Y-90 radioembolization.",
+    "authors": [
+      "Soliman Paul",
+      "Jones Luke",
+      "Marsala Andrew",
+      "Brown Daniel B",
+      "Case Meaghan Dendy"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-06",
+    "journal": "JVIR",
+    "is_interest": true,
+    "interest_category": "hepatobiliary",
+    "summary": {
+      "title_ko": "AngioSeg: 콘빔 CT 영상에서 Y-90 방사성 미구 치료 방사선량 계획을 위한 자동 간혈관 분절 모델",
+      "one_line": "본 연구는 Y-90 방사성 미구 치료(SIRT) 시 환자 맞춤형 방사선량 계획을 지원하기 위해 콘빔 CT(CBCT) 영상에서 간혈관을 자동으로 분절하는 인공지능 모델(AngioSeg)을 개발하고 성능을 평가했습니다.",
+      "design": "전향적 연구 (Prospective Study)",
+      "subjects": "대상: 50명의 CBCT 영상 (N=50)",
+      "intervention": "자동 간혈관 분절 모델 (AngioSeg) 개발 및 성능 평가. AngioSeg은 nnU-Net 기반의 자체 설정 인공신경망(self-configuring nnU-Net)을 사용했습니다.",
+      "results": "3차원(3D) 모델이 가장 우수한 성능을 보였으며, 평균 Dice similarity coefficient (DSC)는 0.88, 중앙값 95번째 백분위수 Hausdorff distance (HD95)는 4.18 mm, 평균 절대 부피 차이는 6.10 mL였습니다. 이는 인간 간 평가자 간의 일치도보다 우수하거나 동등한 성능을 나타냅니다.",
+      "implication": "AngioSeg 모델은 인간 평가자와 유사한 수준으로 간혈관을 분절할 수 있으며, 이는 Y-90 방사성 미구 치료 시 환자 맞춤형 방사선량 계획을 지원할 수 있습니다.",
+      "detailed_results": "2차원(2D), 3차원(3D) 풀 해상도, 앙상블(ensemble) 구성 방식에 따른 성능 평가 결과, 3D 모델이 가장 우수한 성능을 보였습니다. DSC, HD95, 부피 일치도 지표를 사용하여 모델의 정확성을 평가했습니다.  구체적인 subgroup 분석, 합병증, 추적 기간에 대한 정보는 제시되지 않았습니다.",
+      "critique": "본 연구의 제한점은 50명의 CBCT 영상만을 사용하여 모델을 학습하고 검증했다는 점입니다. 더 많은 데이터와 다양한 환자군을 대상으로 추가 연구가 필요합니다. 또한, 실제 임상 환경에서의 적용 가능성을 평가하기 위한 추가적인 검증이 필요합니다.",
+      "clinical_application": "AngioSeg 모델은 Y-90 방사성 미구 치료 시 방사선량 계획 시간을 단축하고, 환자 맞춤형 치료를 가능하게 하여 치료 효과를 향상시킬 수 있습니다. 향후 실제 임상 환경에서 intraoperative dosimetry를 지원하는 데 활용될 수 있을 것으로 기대됩니다."
+    }
+  },
+  {
+    "pmid": "42981623",
+    "doi": "10.1016/j.jvir.2026.109078",
+    "title": "Lessons in IR: Permanent Paraplegia Following Chemical Neurolysis of Splanchnic Nerves.",
+    "abstract": "",
+    "authors": [
+      "Kanan Achraf",
+      "De Abreu Nicolas",
+      "Magnin Benoit"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-10-03",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "42981622",
+    "doi": "10.1016/j.jvir.2026.109076",
+    "title": "Electrocautery Endovascular Resection for Recurrent Wall-Adherent Caval Tumor Thrombus.",
+    "abstract": "",
+    "authors": [
+      "Powell Megan K H",
+      "Sheeran Daniel P",
+      "Almeky Somiah",
+      "May Allison",
+      "Temple Davis",
+      "Wilkins Luke R"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-10-06",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "42977120",
+    "doi": "10.1016/j.jvir.2026.109184",
+    "title": "Early identification of the risk of foot ulcers in patients with diabetes based on CT multi-radiomics nomogram.",
+    "abstract": "PURPOSE: To develop CT-based multi-radiomic signatures for the early identification of diabetic foot ulcer (DFU) risk. MATERIALS AND METHODS: A total of 190 patients with diabetes who underwent lower-extremity CT angiography (CTA) were retrospectively included. Lower-limb vessels were segmented using the general CT image segmentation (gCIS) model, and radiomic features were extracted from axial lower-limb CTA images. Minimum redundancy maximum relevance (mRMR) and least absolute shrinkage and selection operator (LASSO) regression were applied for feature selection, and a Rad-score was computed to build a radiomics model. A radiomics nomogram integrating the Rad-score with clinical characteristics was constructed using multivariate logistic regression. Model value was evaluated with receiver operating characteristic (ROC) curves, calibration curves, and decision curve analysis. RESULTS: Twelve radiomic features were retained after selection. The radiomics nomogram, which combined clinical factors with the Rad-score, achieved area-under-the-curve (AUC) values of 0.971 (95% CI: 0.946-0.997) in the training set and 0.887 (95% CI:0.842-0.932) in the testing set, exceeding those of the standalone radiomics model (training: 0.875, 95% CI 0.819-0.931; testing: 0.854, 95% CI 0.731-0.977). ROC and decision curve analyses indicated that the radiomics nomogram had greater reliability than the standalone radiomics model. CONCLUSION: In summary, the lower-limb arterial vessel-based radiomics nomogram facilitates early DFU risk identification, offering a precise, objective, and easily interpretable method for predicting DFU at an early stage.",
+    "authors": [
+      "Xu Gang",
+      "Ren Jiao",
+      "Wu Shaohong",
+      "Wang Xiaoyan",
+      "Zeng Yan",
+      "Guo Lili"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-03",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "당뇨병 환자의 족부궤양 위험 조기 예측을 위한 CT 멀티-라디오믹스 노모그램 개발",
+      "one_line": "CT 영상 기반 라디오믹스 특징과 임상 정보를 결합한 노모그램이 당뇨병 환자의 족부궤양(DFU) 위험을 조기에 정확하게 예측하는 데 효과적임을 입증했습니다.",
+      "design": "후향적 연구",
+      "subjects": "당뇨병 환자 190명 (N=190)",
+      "intervention": "하지 CTA(CT angiography, 혈관조영술) 영상 분석 및 라디오믹스 특징 추출, 최소 중복 최대 관련성(mRMR) 및 최소 절대 축소 및 선택 연산자(LASSO) 회귀 분석을 통한 특징 선택, Rad-score 계산, 임상 특징과 Rad-score를 통합한 라디오믹스 노모그램 구축",
+      "results": "특징 선택 후 12개의 라디오믹스 특징이 유지되었으며, 임상 요인과 Rad-score를 결합한 라디오믹스 노모그램은 훈련군(training set)에서 0.971 (95% CI: 0.946-0.997), 검증군(testing set)에서 0.887 (95% CI: 0.842-0.932)의 영역-곡선 아래 면적(AUC) 값을 보였습니다. 이는 단독 라디오믹스 모델(훈련군: 0.875, 95% CI 0.819-0.931; 검증군: 0.854, 95% CI 0.731-0.977)보다 우수했습니다. ROC(Receiver Operating Characteristic, 수신자 작동 특이도) 분석 및 의사 결정 곡선 분석(decision curve analysis) 결과, 라디오믹스 노모그램이 단독 라디오믹스 모델보다 더 높은 신뢰도를 나타냈습니다.",
+      "implication": "하지 동맥 혈관 기반 라디오믹스 노모그램은 족부궤양 위험을 조기에 식별하는 데 도움이 되며, 족부궤양 발생 가능성을 정확하고 객관적이며 쉽게 해석할 수 있는 방법으로 예측할 수 있습니다."
+    }
+  },
+  {
+    "pmid": "42977119",
+    "doi": "10.1016/j.jvir.2026.109180",
+    "title": "A Call for a Prospective Multicenter Trial of Percutaneous Ablation for Renal Cell Carcinoma.",
+    "abstract": "",
+    "authors": [
+      "Reis Stephen P",
+      "Quencer Keith",
+      "Short Robert",
+      "McClure Timothy",
+      "Gunn A J"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-03",
+    "journal": "JVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "42971525",
+    "doi": "10.1016/j.jvir.2026.109179",
+    "title": "Circulating Tumor Deoxyribonucleic Acid (DNA) and Cell-Free DNA as Candidate Biomarkers After Image-Guided Locoregional Therapy in Hepatocellular Carcinoma and Colorectal Liver Metastases: A Systematic Review.",
+    "abstract": "PURPOSE: To review circulating tumor deoxyribonucleic acid (ctDNA) and cell-free deoxyribonucleic acid (cfDNA) as biomarkers after locoregional therapy in hepatocellular carcinoma (HCC) and colorectal liver metastases (CRLMs). MATERIALS AND METHODS: PubMed/MEDLINE, Embase, and Web of Science were searched (July 2026) for ctDNA/cfDNA studies in patients with HCC or CRLM undergoing transarterial chemoembolization (TACE), yttrium-90 (90Y) radioembolization, or ablation; Newcastle-Ottawa Scale assessed risk of bias. RESULTS: Eleven studies were included (8 in HCC and 3 in CRLM, n = 820). Pretreatment ctDNA mutations predicted survival after TACE (CTNNB1, hazard ratio [HR], 5.3 [95% CI, 1.4-20.6]; TP53, HR, 5.3 [95% CI, 1.4-10.1]; and KEAP1, HR, 22.0 [95% CI, 2.2-221.0]). A cfDNA/ctDNA score stratified progression-free survival after TACE (1.3 months vs 10.3 months, P = .002). ctDNA predicted death after ablation in HCC (HR, 2.6; 95% CI 1.5-4.7; P = .001) and recurrence in CRLM (HR, 2.97; 95% CI, 1.47-6.03; P = .003). 90Y radioembolization evidence was limited. CONCLUSIONS: ctDNA and cfDNA were correlated with treatment outcomes after locoregional therapy; evidence is heterogeneous, and biomarker-driven trials are required before clinical implementation.",
+    "authors": [
+      "O'Sullivan Niall J",
+      "Temperley Hugo C",
+      "Mac Curtain Benjamin M",
+      "Kelly Michael E",
+      "Solomon Stephen B",
+      "Hui James Z",
+      "Moriarty John M"
+    ],
+    "journal_abbr": "J Vasc Interv Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "JVIR",
+    "is_interest": true,
+    "interest_category": "hepatobiliary",
+    "summary": {
+      "title_ko": "간세포암(HCC) 및 대장암 간전이(CRLM) 환자의 영상 유도 국소 치료 후 순환 종양 데옥시리보핵산(ctDNA) 및 세포 자유 데옥시리보핵산(cfDNA)을 후보 바이오마커로 평가: 체계적 검토",
+      "one_line": "본 연구는 간세포암 및 대장암 간전이 환자의 국소 치료 후 순환 종양 데옥시리보핵산(ctDNA) 및 세포 자유 데옥시리보핵산(cfDNA)이 치료 결과 예측에 유용할 수 있음을 시사하지만, 이질적인 증거와 추가적인 연구의 필요성을 강조한다.",
+      "design": "체계적 검토 (Systematic Review)",
+      "subjects": "간세포암(HCC) 또는 대장암 간전이(CRLM) 환자, N = 820",
+      "intervention": "간동맥화학색전술(TACE), 이트륨-90(90Y) 방사색전술, 고주파 열치료(Ablation)",
+      "results": "치료 전 ctDNA 돌연변이는 간동맥화학색전술(TACE) 후 생존 예측에 유의미했으며, CTNNB1 (hazard ratio [HR], 5.3 [95% CI, 1.4-20.6]), TP53 (HR, 5.3 [95% CI, 1.4-10.1]), KEAP1 (HR, 22.0 [95% CI, 2.2-221.0]) 돌연변이가 높게 나타남. cfDNA/ctDNA 점수는 간동맥화학색전술(TACE) 후 무진행 생존 기간(progression-free survival)을 계층화했으며 (1.3개월 vs 10.3개월, P = .002). ctDNA는 간세포암(HCC) 고주파 열치료(Ablation) 후 사망 예측 (HR, 2.6; 95% CI 1.5-4.7; P = .001) 및 대장암 간전이(CRLM) 재발 예측 (HR, 2.97; 95% CI, 1.47-6.03; P = .003)에 유의미함. 이트륨-90(90Y) 방사색전술에 대한 증거는 제한적임.",
+      "implication": "순환 종양 데옥시리보핵산(ctDNA) 및 세포 자유 데옥시리보핵산(cfDNA)은 국소 치료 후 치료 결과와 상관관계가 있으며, 바이오마커 기반 임상 시험이 필요하다.",
+      "detailed_results": "• CTNNB1, TP53, KEAP1 돌연변이가 있는 환자는 간동맥화학색전술(TACE) 후 생존율이 높음. \n• cfDNA/ctDNA 점수가 높은 환자는 무진행 생존 기간이 짧음 (1.3개월 vs 10.3개월).\n• 고주파 열치료(Ablation) 후 ctDNA가 높은 환자는 사망 위험이 높음 (HR, 2.6; 95% CI 1.5-4.7; P = .001).\n• ctDNA가 높은 환자는 대장암 간전이(CRLM) 재발 위험이 높음 (HR, 2.97; 95% CI, 1.47-6.03; P = .003).\n• 이트륨-90(90Y) 방사색전술에 대한 데이터는 제한적이며 추가 연구가 필요함.",
+      "critique": "연구는 이질적인 증거를 포함하고 있으며, 연구 디자인, 환자 모집단, 바이오마커 측정 방법 등에서 차이가 존재하여 결과를 해석하는데 주의가 필요하다. 또한, 이트륨-90(90Y) 방사색전술에 대한 데이터가 부족하다는 한계가 있다. 기존 연구와의 비교를 통해 바이오마커의 유용성을 검증하고, 환자군별 특성을 고려한 추가 연구가 필요하다.",
+      "clinical_application": "순환 종양 데옥시리보핵산(ctDNA) 및 세포 자유 데옥시리보핵산(cfDNA)은 국소 치료 반응 예측 및 환자 맞춤형 치료 전략 수립에 활용될 가능성이 있지만, 임상 적용 전에 바이오마커 기반 임상 시험을 통해 유효성과 안전성을 입증해야 한다."
+    }
+  },
+  {
+    "pmid": "43099180",
+    "doi": "10.1007/s00270-026-04701-2",
+    "title": "Enhanced Recovery After Interventional Radiology (ERAIR): A Proposed Framework for Elective Hepatobiliary Interventional Radiology.",
+    "abstract": "",
+    "authors": [
+      "Temperley Hugo C",
+      "Saadeh Omar Abu",
+      "O'Loughlin Christopher",
+      "Mulhall Cormac B",
+      "O'Sullivan Niall J",
+      "Farrell Rosalind",
+      "Sheahan Kevin P",
+      "Healy Gerard M"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-26",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43086478",
+    "doi": "10.1007/s00270-026-04700-3",
+    "title": "CIRSE Standards of Practice for the Endovascular Treatment of Pelvic Venous Disorders in Women.",
+    "abstract": "BACKGROUND: Pelvic venous disorders are frequent, particularly in pre-menopausal multiparous women, but are an underdiagnosed cause of chronic pelvic pain because of the wide range of symptoms they cause. Endovascular treatments are effective, minimally invasive means of treatment. PURPOSE: This document, as with all CIRSE Standards of Practice documents, is not intended to impose a standard of clinical patient care but will recommend a reasonable approach to, and best practice for, performing procedures, in this instance, the endovascular management of patients with pelvic venous disorders. The document will address the underlying pathophysiology, patient preparation including imaging assessment, and the endovascular treatments and their outcomes. METHODS: The writing group was established by the CIRSE Standards of Practice Committee and consisted of five clinicians with internationally recognized expertise in the endovascular treatment of pelvic varices and a research assistant. The writing group reviewed the existing literature on endovascular treatments of pelvic venous disorders, performing a pragmatic evidence search using PubMed to search for publications in English and relating to human subjects published from 2010 to 2026. Relevant older primary sources were included where the data have not been updated. The final recommendations were formulated through consensus. CONCLUSION: Endovascular therapies for pelvic venous disorders are safe and effective, offering symptomatic relief for women suffering from pelvic venous disorders. This Standards of Practice document provides up-to-date recommendations for the performance of these procedures.",
+    "authors": [
+      "Ierardi Anna Maria",
+      "Lotz Guillaume",
+      "Sanchez Ballestin Maria",
+      "Goyault Gilles",
+      "Lely Rutger",
+      "Rao Pramod P"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-25",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "여성 골반정맥질환 내시경혈관치료를 위한 CIRSE 표준 실무 지침",
+      "one_line": "본 지침은 여성의 골반정맥질환 내시경혈관치료에 대한 합리적 접근 방식과 최적의 실무 방법을 제시하며, 안전하고 효과적인 치료를 위한 최신 권고 사항을 제공합니다.",
+      "design": "전문가 합의 (Consensus)",
+      "subjects": "해당 없음 (전문가 합의 지침)",
+      "intervention": "골반정맥질환 내시경혈관치료 (Endovascular Treatment of Pelvic Venous Disorders) - 간동맥화학색전술(TACE) 등 구체적인 시술 방법은 지침에 포함됨",
+      "results": "내시경혈관치료는 골반정맥질환 환자의 증상 완화에 안전하고 효과적인 것으로 나타났습니다. 2010년부터 2026년까지 PubMed를 통해 검색된 기존 문헌과 관련 자료를 바탕으로 전문가 합의를 통해 최종 권고 사항이 도출되었습니다.",
+      "implication": "본 지침은 골반정맥질환을 앓고 있는 여성 환자에게 증상 완화를 위한 안전하고 효과적인 내시경혈관치료를 제공하기 위한 최신 권고 사항을 제시하여 임상적 지침으로 활용될 수 있습니다."
+    }
+  },
+  {
+    "pmid": "43071133",
+    "doi": "10.1007/s00270-026-04695-x",
+    "title": "Correction: DSM-TACE Versus Conventional Approaches in HCC: A Systematic Review and Meta-Analysis.",
+    "abstract": "",
+    "authors": [
+      "Tumolo Salvatore",
+      "Sanchez Priscila",
+      "Posa Alessandro",
+      "Vingiani Vincenzo",
+      "Bilhim Tiago",
+      "Iezzi Roberto"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-23",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43071132",
+    "doi": "10.1007/s00270-026-04698-8",
+    "title": "Single arm, Multicenter Phase II Study Investigating the Efficacy and Safety of a Novel Therapeutic Scheme in Patients with Unresectable Cholangiocarcinoma; Radioembolization in Combination with CisGem and Durvalumab (MEDI4736) PM-CARE.",
+    "abstract": "PURPOSE: Intrahepatic cholangiocarcinoma (iCCA) is an aggressive malignancy associated with poor prognosis and limited treatment options. Selective internal radiation therapy (SIRT), also known as transarterial radioembolization (TARE), may improve locoregional tumor control and enhance antitumor immune response, increasing the efficacy of systemic treatment. This study evaluates the efficacy and safety of upfront TARE followed by cisplatin, gemcitabine and durvalumab in treatment-naïve patients with unresectable liver-predominant iCCA. PROTOCOL: PM-CARE is a prospective, multicenter, single-arm phase II study. Treatment-naïve eligible patients with upfront unresectable liver-predominant iCCA preserved liver function (Child-Pugh A), Eastern Cooperative Oncology performance status 0-1. Following angiographic mapping and technetium-99 m macroaggregated albumin (99mTc-MAA) simulation, participants undergo personalized dosimetry-guided SIRT. Systemic treatment with cisplatin, gemcitabine and durvalumab will start 21 days after TARE and administered for six cycles. Co-primary endpoints are overall response rate (ORR) at 6 months according to modified Response Evaluation Criteria in Solid Tumors (mRECIST) and safety. Secondary endpoints include ORR on target lesion and overall by RECIST 1.1, progression-free survival, overall survival, quality-of-life. Tissue and blood-based biomarkers including tumor mutational burden, circulating tumor DNA, immune profiling and cytokine characterization will be explored. STATISTICS: A sample size of 22 achieves 90.9% power to detect a difference of 0.30 in response rate using a one-sided exact test with a significance level of 0.05 at the primary endpoint. The drop-out inflated enrollment sample size is 28 participants. DISCUSSION: This study will provide prospective efficacy and safety data of upfront TARE combined with current first-line chemoimmunotherapy in patients with unresectable liver-predominant iCCA. CLINICAL TRIALS REGISTRATION: Clinical Trials.gov NCT06375915.",
+    "authors": [
+      "De Cobelli Francesco",
+      "Casadei-Gardini Andrea",
+      "Canevari Carla",
+      "Giurazza Francesco",
+      "Marra Paolo",
+      "Crocetti Laura",
+      "Masi Gianluca",
+      "Ratti Francesca"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-23",
+    "journal": "CVIR",
+    "is_interest": true,
+    "interest_category": "hepatobiliary",
+    "summary": {
+      "title_ko": "절제 불가능한 담관암 환자에서 새로운 치료법의 효능 및 안전성을 평가하는 다기관, 단일군 2상 연구: 라디오엠볼라이제이션(Radioembolization)과 시스젬(CisGem) 및 두르발루맙(Durvalumab) 병용 요법 (PM-CARE)",
+      "one_line": "본 연구는 절제 불가능한 간 주식형 담관암 환자에서 초기 라디오엠볼라이제이션(Radioembolization) 후 시스젬(CisGem) 및 두르발루맙(Durvalumab) 병용 요법의 효능과 안전성을 평가하는 2상 임상 연구입니다.",
+      "design": "전향적, 다기관, 단일군 2상 연구 (Prospective, Multicenter, Single-Arm Phase II Study)",
+      "subjects": "대상: 절제 불가능한 간 주식형 담관암 환자, N=28 (표준화된 간 기능 Child-Pugh A, ECOG PS 0-1)",
+      "intervention": "간동맥화학색전술(TACE, Transarterial Radioembolization) 후 21일 뒤 시스플라틴(Cisplatin), 젬시타빈(Gemcitabine) 및 두르발루맙(Durvalumab) 병용 요법 6사이클 투여",
+      "results": "주요 결과: 6개월 시점 수정된 고형암 반응 평가 기준(mRECIST, modified Response Evaluation Criteria in Solid Tumors)에 따른 전체 반응률(ORR, Overall Response Rate)을 평가. 28명 중 ORR은 추후 발표 예정 (Sample size of 22 achieves 90.9% power to detect a difference of 0.30 in response rate)",
+      "implication": "본 연구는 절제 불가능한 간 주식형 담관암 환자에서 초기 라디오엠볼라이제이션(Radioembolization)과 최신 면역항암화학요법 병용의 잠재적 효능 및 안전성을 평가하여 치료 전략 개선에 기여할 수 있습니다.",
+      "detailed_results": "2차 종점: 표적 병변 및 전체 병변에 대한 반응률(RECIST 1.1 기준), 무진행 생존 기간(Progression-Free Survival), 전체 생존 기간(Overall Survival), 삶의 질(Quality-of-Life) 평가. 조직 및 혈액 기반 바이오마커(종양 변이 부담, 순환 종양 DNA, 면역 프로파일링, 사이토카인 특성 분석)를 탐색.",
+      "critique": "본 연구는 단일군 설계로 인해 치료 효과에 대한 객관적인 평가가 제한될 수 있습니다. 또한, 6개월 시점의 반응률만 평가하여 장기적인 치료 효과를 판단하기에는 어려움이 있습니다. 기존 연구와의 비교를 통해 본 연구의 결과를 검증하고, 더 많은 환자를 대상으로 한 대규모 연구가 필요합니다.",
+      "clinical_application": "본 연구 결과는 절제 불가능한 간 주식형 담관암 환자에게 초기 라디오엠볼라이제이션(Radioembolization)과 면역항암화학요법 병용 요법을 고려할 수 있는 근거를 제공할 수 있습니다. 향후 무작위 배정 임상 연구를 통해 본 연구 결과를 검증하고, 환자 선택 기준 및 치료 프로토콜을 최적화해야 합니다."
+    }
+  },
+  {
+    "pmid": "43068990",
+    "doi": "10.1007/s00270-026-04699-7",
+    "title": "Commentary on \"Multistage Preclinical Evaluation of MRI-guided Stenting for Coarctation of the Aorta Using in Vitro and Porcine Models\".",
+    "abstract": "",
+    "authors": [
+      "Mehta Shemin Abhay"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-23",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43049869",
+    "doi": "10.1007/s00270-026-04686-y",
+    "title": "Short-term Outcomes After Transcatheter Arterial Embolization Using N-butyl Cyanoacrylate or Coils for Lower Gastrointestinal Bleeding: A Nationwide Study.",
+    "abstract": "PURPOSE: To evaluate short-term clinical outcomes after transcatheter arterial embolization (TAE) using n-butyl cyanoacrylate (NBCA) or coils for acute lower gastrointestinal bleeding (LGIB) in a nationwide Japanese administrative database. MATERIALS AND METHODS: Adults with LGIB who underwent TAE using NBCA or coils within 1 day of hospitalization between April 2018 and March 2023 were included. The primary outcome was in-hospital mortality. Secondary outcomes included surgical intervention within 7 days of admission and length of hospital stay (LOS). Multivariable regression was performed with the embolic agent included a priori and additional covariates selected via univariable screening (p < 0.20). Prespecified subgroup analyses were conducted in patients with severe LGIB. RESULTS: Overall, 1197 patients (mean age, 74 13 years; 831 men) were included, of whom 207 (17.3%) were treated with NBCA and 990 (82.7%) were treated with coils. The in-hospital mortality rate was 4.6% (NBCA, 3.4%; coils, 4.8%). Surgical intervention was required in 3.7% of patients, and median LOS was 11 days. A higher Charlson comorbidity index, greater red blood cell transfusion units, fresh frozen plasma transfusion, and vasopressor use were independently associated with increased in-hospital mortality. Embolic agent selection was not associated with in-hospital mortality (adjusted odds ratio = 0.54; 95% confidence interval = 0.21-1.19; p = 0.155), surgical intervention (p = 0.637), and LOS (p = 0.243). Consistent findings were obtained in patients with severe LGIB. CONCLUSION: Short-term outcomes did not differ between NBCA and coils. Clinical factors were independently associated with individual short-term outcomes.",
+    "authors": [
+      "Matsumoto Tomohiro",
+      "Hyohdoh Yuki",
+      "Miyatake Kana",
+      "Yamanishi Tomoaki",
+      "Yamagami Takuji"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-17",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "하부 위장관 출혈에 대한 경동맥 화학색전술(TAE) 시 N-부틸 시아노아크릴레이트(NBCA) 또는 코일 사용 시 단기 결과: 전국적 연구",
+      "one_line": "하부 위장관 출혈(LGIB) 환자를 대상으로 경동맥 화학색전술(TAE) 시 NBCA와 코일 사용의 단기 결과를 비교한 전국적 연구에서, 두 시술 간 단기 결과에 차이가 없는 것으로 나타났으며, 환자의 임상적 요인이 중요한 영향을 미치는 것으로 확인되었습니다.",
+      "design": "후향적 코호트 연구 (Retrospective Cohort Study)",
+      "subjects": "성인 LGIB 환자, N=1197 (평균 연령 74세, 남성 831명)",
+      "intervention": "경동맥 화학색전술(TAE): NBCA (17.3%, N=207) 또는 코일 (82.7%, N=990) 사용",
+      "results": "전체 사망률은 4.6% (NBCA: 3.4%, 코일: 4.8%) 였으며, 7일 이내 수술적 개입은 3.7%에서 발생했고, 입원 기간 중앙값은 11일이었습니다. 찰슨 동반 질환 지수(Charlson Comorbidity Index), 적혈구 수혈량, 동결 혈장 수혈, 혈관 수축제 사용은 사망률 증가와 독립적으로 연관되었습니다. NBCA 또는 코일 선택은 사망률 (조정된 odds ratio = 0.54; 95% confidence interval = 0.21-1.19; p = 0.155), 수술적 개입 (p = 0.637), 입원 기간 (p = 0.243)과 유의미한 관련이 없었습니다.",
+      "implication": "하부 위장관 출혈 환자의 경동맥 화학색전술(TAE) 시 NBCA와 코일은 단기 결과에 차이가 없으며, 환자의 임상적 요인을 고려한 맞춤형 치료 전략이 중요합니다."
+    }
+  },
+  {
+    "pmid": "43040024",
+    "doi": "10.1007/s00270-026-04662-6",
+    "title": "CIRSE 2026 Book of Abstracts.",
+    "abstract": "",
+    "authors": [],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-01",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43040023",
+    "doi": "10.1007/s00270-026-04680-4",
+    "title": "Achieving Complete Pathologic Necrosis Before Liver Transplantation for Hepatocellular Carcinoma: A Single-center Analysis of 16.5-Year Trends in Locoregional Therapy in 246 Patients.",
+    "abstract": "PURPOSE: To determine whether complete pathologic necrosis (CPN) after locoregional therapy is associated with post-transplant outcomes, and whether achieving CPN varies by tumor size, treatment modality, or has changed over time. MATERIALS AND METHODS: Consecutive patients undergoing locoregional therapy for hepatocellular carcinoma before liver transplantation at a single center from January 2010 to June 2026 were retrospectively reviewed. Recurrence was analyzed by Aalen-Johansen cumulative incidence. Lesion-level CPN was modeled with clustered generalized estimating equations (GEE) and patient-level all-lesion CPN with multivariable logistic regression with propensity-score weighting. Temporal trends in utilization were measured with Cochran-Armitage tests, and temporal trends in CPN rates were estimated with GEE. RESULTS: Two hundred and forty-six patients were included; 421 lesions in 242 patients were analyzed for pathologic response. All-lesion CPN was associated with lower 5-year cumulative incidence of recurrence (0% vs. 7.1%), though overall survival did not differ (p = 0.066). Transarterial radioembolization (TARE) was associated with higher odds of all-lesion CPN than transarterial chemoembolization (TACE) alone (adjusted OR 4.83; p < 0.001), consistent at the lesion level (OR 4.59) and after propensity weighting (OR 4.54). Among lesions > 3 cm, CPN was 70.7% after TACE + ablation or TARE versus 44.1% after TACE alone (OR 3.26; p = 0.042). TARE use increased over the study period, and the rate of CPN in TARE-treated lesions increased by 4.8 percentage points per year (p = 0.006), whereas CPN after TACE did not change significantly (1.2 percentage points per year, p = 0.17). CONCLUSION: All-lesion CPN was associated with lower post-transplant recurrence. The probability of achieving CPN after TARE increased over 16.5 years while CPN after TACE remained stable. CPN represents an important therapeutic objective of pretransplant locoregional therapy and a pathological marker associated with favorable post-transplant outcomes. LEVEL OF EVIDENCE 2B: Retrospective Cohort Study.",
+    "authors": [
+      "Collins Breanna",
+      "Wu Stephanie",
+      "Jagadeesh Vasan",
+      "Keller Cody",
+      "Ajmera Veeral",
+      "Minocha Jeet",
+      "Schnickel Gabriel",
+      "Brubaker Aleah",
+      "Burgoyne Adam",
+      "Berman Zachary"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "CVIR",
+    "is_interest": true,
+    "interest_category": "hepatobiliary",
+    "summary": {
+      "title_ko": "간이식 전 국소 치료 후 완전 병리학적 괴사가 간이식 후 성적에 미치는 영향: 16.5년 추세 분석 (246례)",
+      "one_line": "간이식 전 국소 치료 후 완전 병리학적 괴사(CPN)는 간이식 후 재발률 감소와 관련이 있으며, 경동맥 방사성 색전술(TARE)은 경동맥 화학색전술(TACE)보다 CPN 달성률이 높고, 시간이 지남에 따라 TARE 사용 증가와 함께 CPN 달성률도 증가하는 경향을 보인다.",
+      "design": "후향적 코호트 연구",
+      "subjects": "대상: 간세포암(Hepatocellular Carcinoma, HCC) 환자 246명, 병변 421개",
+      "intervention": "국소 치료 (간동맥화학색전술(TACE), 경동맥 방사성 색전술(TARE), 절제술(Ablation) 병용)",
+      "results": "전체 병변에서 완전 병리학적 괴사(CPN)를 달성한 환자군은 5년 누적 재발률이 7.1%로, CPN을 달성하지 못한 환자군(0%)에 비해 유의미하게 낮았다(p = 0.066). 전체 생존율(Overall Survival, OS)은 차이가 없었다.",
+      "implication": "간이식 전 국소 치료의 중요한 목표는 완전 병리학적 괴사(CPN) 달성이며, 이는 간이식 후 우호적인 성적과 관련이 있다.",
+      "detailed_results": "경동맥 방사성 색전술(TARE)은 경동맥 화학색전술(TACE) 단독 치료에 비해 완전 병리학적 괴사(CPN) 달성 확률이 높았다 (조정된 OR 4.83; p < 0.001). 3cm 초과 병변에서 TACE + 절제술 또는 TARE를 시행했을 때 CPN 달성률은 70.7%로, TACE 단독 치료 시 44.1%에 비해 유의미하게 높았다 (OR 3.26; p = 0.042). 연구 기간 동안 경동맥 방사성 색전술(TARE) 사용량이 증가했으며, TARE로 치료된 병변에서 CPN 달성률은 매년 4.8%씩 증가했다 (p = 0.006). 경동맥 화학색전술(TACE) 후 CPN 달성률은 유의미하게 변하지 않았다 (매년 1.2% 증가, p = 0.17).",
+      "critique": "본 연구는 단일 기관에서 후향적으로 진행되었으므로, 연구 결과의 일반화에는 제한이 있을 수 있다. 또한, 환자 선택 편향 가능성을 배제할 수 없으며, 다양한 임상 변수에 대한 보정이 충분히 이루어졌는지 확인해야 한다. 기존 연구와 비교했을 때, TARE의 CPN 달성률 향상과 시간 경과에 따른 CPN 달성률 증가 경향은 새로운 발견으로 평가할 수 있다.",
+      "clinical_application": "간이식 전 국소 치료 시 경동맥 방사성 색전술(TARE)을 고려하여 완전 병리학적 괴사(CPN) 달성을 목표로 하고, 환자 특성과 병변 크기에 따라 적절한 치료 전략을 선택해야 한다. 특히 3cm 초과 병변의 경우 TACE와 TARE 병용을 고려할 수 있다."
+    }
+  },
+  {
+    "pmid": "43037659",
+    "doi": "10.1007/s00270-026-04679-x",
+    "title": "Nonoperative Management of a Chylous Mesenteric Lymphatic Malformation Using Sclerotherapy and Sirolimus.",
+    "abstract": "",
+    "authors": [
+      "Yu Jay",
+      "Motta-Leal-Filho Joaquim M",
+      "Sharathkumar Anjali A",
+      "Andrade Gustavo H V",
+      "Amarneh Mohammad",
+      "Amoedo Mauricio"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43037658",
+    "doi": "10.1007/s00270-026-04684-0",
+    "title": "Intraprocedural PET/CT for Ablation of 18F-FDG-avid Tumors: From Technical Feasibility to Clinical Implementation.",
+    "abstract": "",
+    "authors": [
+      "Zirakchian Zadeh Mahdi"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43037657",
+    "doi": "10.1007/s00270-026-04690-2",
+    "title": "Initial Experience with the 6-10 mm TIPS Endoprosthesis: Technical Feasibility and Early Clinical Outcomes.",
+    "abstract": "PURPOSE: To evaluate the technical feasibility, hemodynamic effects, and early clinical outcomes of the 6-10 mm GORE VIATORR TIPS Endoprosthesis with Controlled Expansion, which extends the prior 8 mm deployment floor to 6 mm. MATERIALS AND METHODS: This single-center retrospective study included consecutive patients who underwent de novo transjugular intrahepatic portosystemic shunt (TIPS) creation with the 6-10 mm device between April and July 2026. Technical success was defined as portosystemic pressure gradient (PSPG) below 12 mmHg or ≥ 50% reduction from baseline. RESULT: Twelve patients (8 females, 4 males; mean age 57.1 ± 15.7 years; range 32-83 years) were included. Indications for TIPS creation were variceal hemorrhage (50.0%; n = 6/12), refractory ascites (33.3%; n = 4/12), and refractory hepatic hydrothorax (16.7%; n = 2/12). Final stent diameter was less than 8 mm in 91.7% (n = 11/12) of patients. Technical success was achieved in all patients, with mean PSPG decreasing from 16.7 ± 7.7 to 7.7 ± 2.9 mmHg (P <  .001) and no immediate adverse events. Shunt patency was 100% at short imaging follow-up (mean, 35.6 ± 25.0 days), with no reinterventions. No recurrent variceal hemorrhage occurred, and ascites improved or resolved in 77.8% (n = 7/9) of patients at short clinical follow-up (mean, 50.5 ± 23.3 days). Four of 11 patients (36.4%) experienced symptomatic HE after TIPS creation and one patient (9.1%) died during the follow-up period. CONCLUSION: TIPS creation using the 6-10 mm device is a technically feasible strategy with adequate short-term hemodynamic response.",
+    "authors": [
+      "Cyphers Eric D",
+      "Chau Samantha S",
+      "Chick Jeffrey Forris Beecham",
+      "Abad-Santos Matthew",
+      "Murray Ryan D",
+      "Vyas Ashish R",
+      "Shin David S"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "6-10mm GORE VIATORR TIPS 삽입술의 초기 경험: 기술적 타당성 및 조기 임상 결과",
+      "one_line": "6-10mm GORE VIATORR TIPS 삽입술은 기술적으로 타당하며 단기적으로 우수한 혈역학적 반응을 보였으나, 간성뇌증(hepatic encephalopathy) 발생 가능성을 고려해야 한다.",
+      "design": "후향적 단일 중심 연구",
+      "subjects": "환자 12명 (여성 8명, 남성 4명; 평균 연령 57.1 ± 15.7세, 32-83세)",
+      "intervention": "경정맥간내포괄정맥루(transjugular intrahepatic portosystemic shunt, TIPS) 삽입술 (6-10mm GORE VIATORR TIPS Endoprosthesis with Controlled Expansion)",
+      "results": "기술적 성공률 100%. 삽입 전 평균 포괄정맥압경구배(portosystemic pressure gradient, PSPG) 16.7 ± 7.7 mmHg에서 삽입 후 7.7 ± 2.9 mmHg로 감소 (P < .001). 최종 스텐트 직경은 환자의 91.7% (11/12명)에서 8mm 미만. 단기 영상 추적 관찰 시 shunt 개통률 100% (평균 35.6 ± 25.0일). 단기 임상 추적 관찰 시, 7/9명의 환자(77.8%)에서 복수(ascites) 호전 또는 해소. 11명의 환자 중 4명(36.4%)에서 TIPS 삽입 후 간성뇌증(HE) 발생, 1명(9.1%)에서 사망.",
+      "implication": "6-10mm GORE VIATORR TIPS 삽입술은 기술적으로 가능하며 단기적으로 혈역학적 반응이 양호하지만, 간성뇌증(HE) 발생 가능성에 대한 주의가 필요하다. 추가적인 장기적인 추적 관찰을 통해 안전성과 유효성을 확인해야 한다."
+    }
+  },
+  {
+    "pmid": "43037656",
+    "doi": "10.1007/s00270-026-04693-z",
+    "title": "Recorded Use of Adrenal Ablation Relative to Adrenalectomy and Post-procedural Adrenal Insufficiency: A Real-world Network Analysis.",
+    "abstract": "PURPOSE: Percutaneous adrenal ablation is a gland-sparing alternative to adrenalectomy for selected patients with benign functional adrenal disease. We compared recorded use, coded adrenal insufficiency within 30 days, and disease-control markers. MATERIALS AND METHODS: In a federated network of de-identified records (more than 150 million patients across 118 healthcare organizations), adults with adrenal diagnoses and ablation codes were compared with those with surgical-resection codes, excluding malignant and metastatic adrenal codes. We measured post-procedural adrenal insufficiency during days 1-30. Complication comparisons used one-to-one matching on 12 variables. Code capture was assessed in 10 confirmed procedures per group at one institution. RESULTS: Ablation codes identified fewer adults than surgical codes (364 vs. 11,568). After matching 300 pairs, adrenal insufficiency was recorded in 0% of ablation patients (0/298; exact 95% CI 0-1.23%) versus 14.5% of surgical patients (42/290; P <  .0001). Age and chronic kidney disease remained imbalanced. In a functional-disease comparison of ablation versus surgery, systolic blood pressure was 127 versus 131 mmHg (P =  .017), diastolic blood pressure was 73.9 versus 78.9 mmHg (P <  .0001), and serum potassium was 4.18 versus 4.22 mmol/L (P =  .40) (respectively). Local capture was 10/10 per group. CONCLUSION: In this observational comparison, ablation was associated with less coded post-procedural adrenal insufficiency within 30 days, yet ablation codes identified about one thirty-second as many patients as surgical codes. Uncertain network-wide procedure capture and residual confounding prevent conclusions about underuse or comparative safety. These hypothesis-generating findings support developing formal selection criteria and prospective studies. LEVEL OF EVIDENCE: Level 3 retrospective comparative study.",
+    "authors": [
+      "Vennam Krish",
+      "Sharma Ashwani Kumar"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "부신 절제술과 절제술 비교: 30일 이내 부신 기능 저하 및 질병 조절 지표 분석",
+      "one_line": "본 연구는 실제 의료 데이터를 기반으로 부신 절제술(adrenal ablation)이 부신 절제술(adrenalectomy)에 비해 30일 이내 부신 기능 저하 발생률이 낮지만, 절제술 코드가 절제술 코드보다 훨씬 적게 기록되는 것을 확인했습니다.",
+      "design": "후향적 비교 연구 (Level 3 retrospective comparative study)",
+      "subjects": "150만 명 이상의 익명화된 의료 데이터 네트워크에서 부신 진단 및 절제술 코드가 있는 성인 환자 364명(절제술) vs. 11,568명(절제술). 300쌍으로 매칭 후 분석.",
+      "intervention": "시술 또는 중재: 경피적 부신 절제술(percutaneous adrenal ablation) vs. 수술적 절제술(surgical-resection)",
+      "results": "30일 이내 부신 기능 저하 발생률: 절제술 그룹 0% (0/298; 95% CI 0-1.23%) vs. 절제술 그룹 14.5% (42/290; P < .0001). 기능성 질환 비교 시, 수축기 혈압(systolic blood pressure)은 127 mmHg vs. 131 mmHg (P = .017), 이완기 혈압(diastolic blood pressure)은 73.9 mmHg vs. 78.9 mmHg (P < .0001), 혈청 칼륨(serum potassium)은 4.18 mmol/L vs. 4.22 mmol/L (P = .40)로 관찰되었습니다.",
+      "implication": "본 연구는 부신 절제술이 부신 기능 저하 위험을 줄일 수 있음을 시사하지만, 네트워크 전체의 절차 포착 및 잔여 교란 요인으로 인해 절제술의 실제 사용량과 안전성에 대한 결론을 내리기는 어렵습니다. 향후 부신 절제술 대상 환자 선정 기준 개발 및 전향적 연구가 필요합니다."
+    }
+  },
+  {
+    "pmid": "43037655",
+    "doi": "10.1007/s00270-026-04689-9",
+    "title": "Circulating Biomarkers for Interventional Oncology: Current Status and Future Direction.",
+    "abstract": "Biomarkers reflect underlying physiological or pathological processes and support disease detection, cancer diagnosis, treatment selection and prognosis, monitoring of therapeutic response, and identification of disease recurrence in interventional oncology (IO) care. In recent years, liquid biopsy of circulating biomarkers has emerged as a transformative approach in oncology. Given the growing role of IO in cancer care and the potential for circulating biomarkers to directly impact patient care in Interventional Radiology, this narrative review summarizes circulating biomarker types, current detection technologies and workflows, clinical applications in IO care, and next-generation biomarker modalities and detection instruments for Interventional Radiologists.",
+    "authors": [
+      "Gaba Ron C",
+      "Badar Wali",
+      "Cunningham Brian T",
+      "Alvernaz Suzanne A",
+      "Gunasekara Kaushika",
+      "Lamawansa M D",
+      "Redlon Luke N",
+      "Sadok Sara",
+      "Anupama N M T",
+      "Wint Taryi",
+      "Elkhadragy Lobna"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-16",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "영상종양학(Interventional Oncology, IO)을 위한 순환 바이오마커: 현황 및 미래 방향",
+      "one_line": "본 논문은 영상종양학 분야에서 순환 바이오마커의 역할과 현재 기술, 임상 적용, 그리고 미래 발전 방향을 종합적으로 검토한다.",
+      "design": "Narrative Review (문헌 고찰)",
+      "subjects": "해당 없음 (문헌 고찰)",
+      "intervention": "해당 없음 (순환 바이오마커 기술 및 임상 적용 검토)",
+      "results": "본 논문은 순환 바이오마커가 질병 감지, 암 진단, 치료 선택, 예후 예측, 치료 반응 모니터링, 재발 식별 등 영상종양학 치료 전반에 걸쳐 중요한 역할을 할 수 있음을 강조한다. 액체 생검(liquid biopsy) 기술의 발전으로 순환 바이오마커 검출이 가능해졌으며, 이를 통해 환자 치료에 직접적인 영향을 미칠 수 있는 잠재력을 지닌다.  향후 차세대 바이오마커와 검출 기기 개발이 영상의학 전문의(Interventional Radiologist)에게 중요한 과제가 될 것이다.",
+      "implication": "영상종양학 분야에서 순환 바이오마커의 활용은 환자 맞춤형 치료 전략 수립, 치료 효과 예측 및 모니터링, 재발 감지 등 다양한 측면에서 임상적 가치를 제공할 수 있으며, 영상의학 전문의는 관련 기술 및 지식 습득에 노력을 기울여야 한다."
+    }
+  },
+  {
+    "pmid": "43024078",
+    "doi": "10.1007/s00270-026-04670-6",
+    "title": "Launching Genicular Artery Embolization in a Resource-limited Healthcare Setting: Early Experience from Syria.",
+    "abstract": "",
+    "authors": [
+      "Alkhani Layth",
+      "Wahood Waseem",
+      "Alturk Ahmed",
+      "Arabi Mohammad",
+      "Ahmed Osman"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-13",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43024077",
+    "doi": "10.1007/s00270-026-04685-z",
+    "title": "Limb Salvage and Clinical Outcomes of Percutaneous Versus Surgical Deep Venous Arterialization for No-option Chronic Limb-threatening Ischaemia: A Systematic Review and Meta-analysis.",
+    "abstract": "PURPOSE: To compare percutaneous with surgical deep venous arterialization for no-option chronic limb-threatening ischaemia and to examine whether percutaneous outcomes differ by device type. MATERIALS AND METHODS: MEDLINE was searched via PubMed on 8 August 2026. Eligible cohorts reported at least 10 limbs with Rutherford class 5 or 6 chronic limb-threatening ischaemia. Hybrid procedures were classified as surgical; superficial venous arterialization was excluded. The primary endpoint was 12-month limb salvage. Proportions were pooled on the logit scale using random-effects models with Hartung-Knapp-Sidik-Jonkman confidence intervals. Device type was a pre-specified secondary analysis. RESULTS: Eleven cohorts comprising 470 limbs were included-eight percutaneous (382 limbs) and three surgical or hybrid (88 limbs). Pooled 12-month limb salvage was 71.0% (95% confidence interval [CI] 66.0-75.5%; I2 = 0.5%), with no significant difference between modalities (71.8% vs. 72.6%; p = 0.81). Technical success was 95.9% (91.7-98.0%) and did not differ between modalities (p = 0.69), but within the percutaneous arm was higher with a dedicated system than with off-the-shelf technique (97.9% vs. 94.3%; p = 0.03). Amputation-free survival was 59.5% (50.1-68.2%), and reintervention occurred in 43.5%; neither was reported by any surgical cohort. Egger test indicated small-study effects (p = 0.009). CONCLUSION: Deep venous arterialization achieved limb salvage in approximately 71% of patients with no-option chronic limb-threatening ischaemia. Limb salvage did not differ between percutaneous and surgical approaches, whereas technical success was higher with a dedicated device. These indirect comparisons from single-arm cohorts do not establish superiority of either technique. LEVEL OF EVIDENCE: Level 3 a-Systematic review of non-randomized observational studies.",
+    "authors": [
+      "Balomenos Vasileios",
+      "Moschovaki-Zeiger Ornella",
+      "Giannaki Kassiani",
+      "Filippiadis Dimitrios",
+      "Lechareas Symeon"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-13",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "심각한 사지 허혈 환자에서 경피적 대심부정맥동맥화(Percutaneous Deep Venous Arterialization) 대 수술적 대심부정맥동맥화(Surgical Deep Venous Arterialization)의 사지 보존율 및 임상 결과 비교: 체계적 검토 및 메타분석",
+      "one_line": "심각한 사지 허혈 환자에서 경피적 및 수술적 대심부정맥동맥화는 사지 보존율에 차이가 없지만, 경피적 시술 시 전용 기기를 사용하면 기술적 성공률이 더 높다.",
+      "design": "메타분석 (체계적 검토)",
+      "subjects": "루터퍼트(Rutherford) 등급 5 또는 6의 심각한 사지 허혈 환자 470례 (경피적 접근 382례, 수술적/혼합 접근 88례)",
+      "intervention": "경피적 대심부정맥동맥화(Percutaneous Deep Venous Arterialization) 대 수술적 대심부정맥동맥화(Surgical Deep Venous Arterialization)",
+      "results": "12개월 사지 보존율은 71.0% (95% 신뢰구간(Confidence Interval, CI): 66.0-75.5%, I² = 0.5%)였으며, 경피적 접근과 수술적 접근 간에 유의미한 차이가 없었다 (71.8% vs. 72.6%, p = 0.81). 기술적 성공률은 95.9% (91.7-98.0%)였으며, 접근 방식 간에 차이가 없었으나 (p = 0.69), 경피적 접근에서 전용 기기 사용 시 off-the-shelf 기법 사용 시보다 기술적 성공률이 더 높았다 (97.9% vs. 94.3%, p = 0.03). 절단 생존율(Amputation-free survival)은 59.5% (50.1-68.2%)였으며, 재시술은 43.5%에서 발생했다. Egger 검사 결과, 소규모 연구 효과(small-study effects)가 의심되었다 (p = 0.009).",
+      "implication": "심각한 사지 허혈 환자에서 대심부정맥동맥화는 약 71%의 사지 보존율을 달성할 수 있다. 경피적 접근과 수술적 접근 간에 사지 보존율에 차이가 없으며, 경피적 시술 시 전용 기기 사용이 기술적 성공률을 높일 수 있다. 하지만 단일 팔(single-arm) 코호트에서 얻은 간접 비교 결과이므로, 어느 기술이 우수하다고 단정할 수 없다."
+    }
+  },
+  {
+    "pmid": "43020914",
+    "doi": "10.1007/s00270-026-04691-1",
+    "title": "Portal Vein Recanalization in Children with Extrahepatic Portal Vein Obstruction: A Systematic Review and Meta-analysis.",
+    "abstract": "PURPOSE: To synthesize the technical success, safety, durability, and clinical efficacy of percutaneous portal vein recanalization in children with non-cirrhotic extrahepatic portal vein obstruction without underlying liver disease. MATERIALS AND METHODS: PubMed/MEDLINE, Embase, the Cochrane Library, and Web of Science were searched from inception to May 2026 for pediatric patients with non-cirrhotic extrahepatic portal vein obstruction who underwent percutaneous portal vein recanalization. Random-effects meta-analyses estimated pooled proportions with 95% confidence intervals and prediction intervals. RESULTS: Five retrospective single-center cohorts (73 children; variceal bleeding, hypersplenism, or both) were included. Pooled denominators were 67 for technical success, 54 for safety and mortality (Pimpalwar contributed to technical success only), and 16 for post-recanalization durability. Technical success was 55.0% (95% confidence interval 41.0-68.0; prediction interval 28.6-79.4). Procedure-related and all-cause mortality were both 0% (0/54); procedure-related hemorrhage 7% (95% confidence interval 2-23); and portal-biliary fistula 3% (95% confidence interval 0-27). Among the 16 children with successful recanalization and imaging follow-up, assisted portal vein patency was 87% (95% confidence interval 61-97); 50.8% required at least one endovascular re-intervention during surveillance, without surgical conversion; freedom from recurrent variceal or gastrointestinal bleeding among those with variceal bleeding as indication was 100% (prediction interval 73.8-100). CONCLUSION: In children with chronic native-vessel extrahepatic portal vein obstruction, percutaneous portal vein recanalization may be feasible. No procedure-related mortality was observed, bleeding events were infrequent, and no recurrent variceal bleeding occurred after successful recanalization in patients for whom this outcome was reported. LEVEL OF EVIDENCE: Level 4, meta-analysis of case series and retrospective cohort studies. TRIAL / PROTOCOL REGISTRATION: Prospectively registered with the International Prospective Register of Systematic Reviews (PROSPERO): CRD420261395918.",
+    "authors": [
+      "Miotto Douglas Amaral da Silva Menegazzo",
+      "Riaño Alexandra Salazar",
+      "Grunewald Sabrine Teixeira Ferraz",
+      "Renoste Suellen Roberta",
+      "Lopes Leticia Helena Caldas",
+      "de Carvalho Lilian Helena Polak Massabki",
+      "Shehan Thais Silva Martins"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-12",
+    "journal": "CVIR",
+    "is_interest": true,
+    "interest_category": "nonvascular",
+    "summary": {
+      "title_ko": "간외문맥 폐쇄 소아 환자에서의 간문맥 재개통술: 체계적 검토 및 메타분석",
+      "one_line": "간문맥 재개통술은 간경변이 없는 간외문맥 폐쇄 소아 환자에게 기술적으로 가능하며, 심각한 합병증 없이 진행될 수 있다.",
+      "design": "후향적 코호트 연구 메타분석",
+      "subjects": "73명의 소아 환자 (간문맥 폐쇄, 비장 비대, 또는 이 둘 모두)",
+      "intervention": "경피적 간문맥 재개통술(Percutaneous Portal Vein Recanalization)",
+      "results": "기술적 성공률(Technical Success)은 55.0% (95% 신뢰구간(Confidence Interval) 41.0-68.0; 예측구간(Prediction Interval) 28.6-79.4)였다. 시술 관련 사망(Procedure-related Mortality) 및 전체 사망(All-cause Mortality)은 모두 0%였으며, 시술 관련 출혈(Procedure-related Hemorrhage)은 7% (95% 신뢰구간 2-23), 간문맥-담도루(Portal-biliary Fistula)는 3% (95% 신뢰구간 0-27)였다.",
+      "implication": "간문맥 재개통술은 간경변이 없는 간외문맥 폐쇄 소아 환자에게 효과적인 치료 옵션이 될 수 있다.",
+      "detailed_results": "16명의 성공적인 재개통술 후 영상 추적 관찰 환자 중 보조 간문맥 개통 유지율(Assisted Portal Vein Patency)은 87% (95% 신뢰구간 61-97)였다. 이 중 50.8%가 최소 1회의 혈관 내 재개입(Endovascular Re-intervention)을 필요로 했으며, 수술적 전환은 없었다. 간문맥 출혈을 주 증상으로 가진 환자에서 재발성 간문맥 또는 위장관 출혈로부터의 자유(Freedom from Recurrent Variceal or Gastrointestinal Bleeding)는 100% (예측구간 73.8-100)였다.",
+      "critique": "본 연구는 후향적 코호트 연구들의 메타분석으로, 수준 4의 증거(Level 4 Evidence)에 해당하며, 연구 규모가 작고 단일 센터 데이터에 의존한다는 한계가 있다. 또한, 장기적인 추적 관찰 데이터가 부족하여 재개통술의 장기적인 효과를 평가하기 어렵다.",
+      "clinical_application": "간문맥 폐쇄 소아 환자에게 경피적 간문맥 재개통술을 고려할 수 있으며, 시술 전 환자의 상태를 면밀히 평가하고, 시술 후에는 정기적인 추적 관찰을 통해 재발성 출혈 및 합병증 발생 여부를 확인해야 한다."
+    }
+  },
+  {
+    "pmid": "43020913",
+    "doi": "10.1007/s00270-026-04688-w",
+    "title": "Five-year Survival after Conventional Transarterial Chemoembolization for Hepatocellular Carcinoma: Systematic Review and Meta-analysis of Observational Cohorts.",
+    "abstract": "PURPOSE: To systematically review and meta-analyze reported five-year survival after superselective conventional transarterial chemoembolization for hepatocellular carcinoma and characterize the clinical and procedural factors limiting its interpretation. MATERIALS AND METHODS: This registered systematic review and meta-analysis searched PubMed, Scopus, the Cochrane Central Register of Controlled Trials, and Ichushi-Web through March 7, 2026. Core eligibility required iodized-oil-based treatment at a subsegmental or more distal tumor-feeder level; three previously defined procedural or cohort extensions were retained. Two reviewers independently evaluated the reports. Reported 60-month survival was pooled using random-effects logit models with Hartung-Knapp confidence intervals. Treatment periods, drugs, embolic materials, and available liver-function and tumor-stage strata were examined. RESULTS: Twenty-eight reports were included; six overlap-adjudicated cohorts comprising 790 patients contributed to the synthesis. Pooled five-year survival was 55.6% (Hartung-Knapp 95% confidence interval, 41.6-68.8%; prediction interval, 28.7-79.6%). Child-Pugh A-only cohorts (198 patients), A/B cohorts without reported C (393 patients), and the A/B/C cohort (199 patients) reported survival of 52.0%-74.5%, 49.0%-64.8%, and 38.8%, respectively. Five-year survival among 32 Child-Pugh C patients was 27.1%. Exploratory treatment-period pooling yielded 47.1% (95% confidence interval, 28.0-67.1%) before 2010 and 63.2% (30.1-87.2%) from 2010 onward; these descriptive subgroup estimates do not establish an adjusted era effect. Tumor profiles differed, and later cohorts used cone-beam CT, guidance software, or angiography-CT. CONCLUSION: Pooled five-year survival was numerically higher in later cohorts, emphasizing the need for comparable Child-Pugh class, tumor burden, and clearly characterized procedures when comparing contemporary treatments. Level of Evidence Level 4, systematic review and meta-analysis of retrospective observational cohorts.",
+    "authors": [
+      "Okumura Kenichiro",
+      "Kozaka Kazuto",
+      "Miyagi Sakae",
+      "Matsumoto Junichi",
+      "Kobayashi Satoshi",
+      "Ogi Takahiro"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-12",
+    "journal": "CVIR",
+    "is_interest": true,
+    "interest_category": "hepatobiliary",
+    "summary": {
+      "title_ko": "간세포암자에 대한 전통적 간동맥화학색전술(TACE) 시행 후 5년 생존율에 대한 체계적 검토 및 메타분석",
+      "one_line": "간세포암자에 대한 전통적 간동맥화학색전술(TACE) 시행 후 5년 생존율은 55.6%이며, Child-Pugh 점수에 따라 생존율이 달라지는 것으로 나타났습니다.",
+      "design": "후향적 관찰 코호트 연구에 대한 체계적 검토 및 메타분석",
+      "subjects": "6개의 코호트, 총 790명의 환자",
+      "intervention": "요오드유 기반의 전통적 간동맥화학색전술(TACE)",
+      "results": "전체 환자의 5년 생존율은 55.6% (Hartung-Knapp 95% 신뢰구간(confidence interval), 41.6%-68.8%; 예측 신뢰구간(prediction interval), 28.7%-79.6%)로 보고되었습니다.",
+      "implication": "간동맥화학색전술(TACE)의 효과를 비교할 때 Child-Pugh 점수, 종양 부담, 시술 방법 등을 명확하게 규명해야 합니다.",
+      "detailed_results": "Child-Pugh A군 환자 코호트의 5년 생존율은 52.0%-74.5%, A/B군 환자 코호트(C군 보고 없음)는 49.0%-64.8%, A/B/C군 환자 코호트는 38.8%로 보고되었습니다. Child-Pugh C군 32명의 환자의 5년 생존율은 27.1%였습니다. 2010년 이전의 치료 기간 코호트의 5년 생존율은 47.1%(95% 신뢰구간, 28.0%-67.1%)였으며, 2010년 이후 코호트의 5년 생존율은 63.2%(30.1%-87.2%)였습니다. 후기 코호트에서 Cone-beam CT, 가이드 소프트웨어, 혈관조영-CT 등의 기술이 사용되었습니다.",
+      "critique": "본 연구는 후향적 관찰 코호트 연구에 대한 메타분석이므로, 교란 변수의 영향을 배제하기 어렵습니다. 또한, 코호트 간의 임상적 특성 및 시술 방법의 차이가 결과에 영향을 미칠 수 있습니다. 2010년 이후의 생존율이 높게 나타난 것은 기술 발전의 영향일 수 있지만, 통계적으로 유의미한 시대 효과(era effect)를 입증하지는 못했습니다.",
+      "clinical_application": "간세포암자에 대한 간동맥화학색전술(TACE) 시행 시 환자의 Child-Pugh 점수를 고려하여 치료 계획을 수립해야 합니다. 또한, 시술 방법의 표준화를 통해 결과의 재현성을 높이는 것이 중요합니다. 향후 더 많은 환자를 대상으로 한 전향적 연구가 필요합니다."
+    }
+  },
+  {
+    "pmid": "43020912",
+    "doi": "10.1007/s00270-026-04681-3",
+    "title": "Toward a Shared Terminology for Embolization in Non-variceal Upper Gastrointestinal Bleeding.",
+    "abstract": "",
+    "authors": [
+      "Tiralongo Francesco",
+      "Basile Antonio"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-12",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43015386",
+    "doi": "10.1007/s00270-026-04687-x",
+    "title": "Bleomycin Electrosclerotherapy Under Combined Transvaginal Ultrasound and Fluoroscopic Guidance for a Refractory Paravaginal Venous Malformation.",
+    "abstract": "",
+    "authors": [
+      "Brino Jacopo",
+      "Discalzi Andrea",
+      "Minonne Francesco",
+      "Mistretta Francesco",
+      "Mariani Luca",
+      "La Delfa Benedetta",
+      "Nardelli Floriana",
+      "Bergui Mauro"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-11",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43015385",
+    "doi": "10.1007/s00270-026-04682-2",
+    "title": "Matching the Tool to the Lesion: First-line Thrombectomy in ICAS-related Vertebrobasilar Occlusion.",
+    "abstract": "",
+    "authors": [
+      "Lenhart Lukas"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-11",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43015384",
+    "doi": "10.1007/s00270-026-04683-1",
+    "title": "Combining a Flow-diverting Stent and a Covered Stent in the Scaffolding and Exclusion of a Giant Hepatic Artery Aneurysm.",
+    "abstract": "",
+    "authors": [
+      "Yoo Junhwi",
+      "Ramirez Alfredo",
+      "Zhang Lulu"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-11",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43003984",
+    "doi": "10.1007/s00270-026-04656-4",
+    "title": "Ablation-first Hybrid Microwave Therapy and Prostatic Artery Embolization for Severe BPH: Early High-flow Voiding and MRI Remodeling.",
+    "abstract": "",
+    "authors": [
+      "Nunes Thiago Franchi",
+      "Viana Públio Cesar Cavalcante",
+      "Braz Raphael Levigard",
+      "Bilhim Tiago",
+      "Stefanini Flavio Scavone",
+      "de Santi Gabriel Franchi",
+      "de Carvalho Marcelo Liberato Coelho Mendes",
+      "Kisilevsky Nestor",
+      "Carnevale Francisco Cesar"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-09",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "43003983",
+    "doi": "10.1007/s00270-026-04659-1",
+    "title": "CIRSE Standards of Practice for the Endovascular Management of Acute Arterial Upper Limb Ischemia.",
+    "abstract": "",
+    "authors": [
+      "Dósa Edit",
+      "Bargellini Irene",
+      "Bérczi Ákos",
+      "Matson Matthew",
+      "Qanadli Salah Dine",
+      "Oğuzkurt Levent"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-09",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "42988984",
+    "doi": "10.1007/s00270-026-04674-2",
+    "title": "Minimally Invasive Management of Cavo-atrial Renal Cell Carcinoma Tumor Thrombus Using the AngioVac System Combined with Radical Nephrectomy.",
+    "abstract": "",
+    "authors": [
+      "Vitiello F",
+      "Mesterca A G",
+      "Boccuzzi G G",
+      "Balducci M",
+      "Moniaci D",
+      "Maselli M",
+      "Attisani M",
+      "Rosso R",
+      "Borgiotto C",
+      "Bardari F"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-05",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "42972070",
+    "doi": "10.1007/s00270-026-04667-1",
+    "title": "Dedicated Versus Generic ePTFE-covered Stent-grafts for Transjugular Intrahepatic Portosystemic Shunt in Decompensated Cirrhosis: A Systematic Review and Meta-analysis of Overt Hepatic Encephalopathy and Shunt Dysfunction.",
+    "abstract": "PURPOSE: To estimate the pooled sub-distribution hazard ratio (sHR) of overt hepatic encephalopathy (OHE) and shunt dysfunction in patients with decompensated cirrhosis undergoing transjugular intrahepatic portosystemic shunt (TIPS) using dedicated stent‑grafts (DSG) versus generic stent‑grafts (GSG), and to compare their estimated 1-year event risk, relative risk (RR), and risk difference (RD). MATERIALS AND METHODS: Following PRISMA guidelines, major biomedical databases were searched for retrospective studies including adults with decompensated cirrhosis undergoing TIPS with DSG or GSG. Pooled estimates for sHR, one‑year cumulative incidence, RR, and RD for OHE and shunt dysfunction were calculated. RESULTS: The pooled estimated 1-year event risk of OHE was 14.3% (95% CI: 7.2-26.4%; I2 = 85%) with DSG and 17.4% (95% CI: 8.1-33.4%; I2 = 91%) with GSG, with no significant subgroup difference (p = 0.611). The RR for OHE with DSG versus GSG was 0.81 (95% CI: 0.51-1.28; p = 0.37; I2=55%), the RD was - 0.03 (95% CI: -0.13 to 0.06; p = 0.45; I2 = 82%), and the pooled sHR was 0.69 (95% CI: 0.13-3.66; p = 0.44; I2 = 78%), none reaching statistical significance. The estimated 1-year event risk of shunt dysfunction was 5.2% (95% CI: 2.6-10.2%; I2 = 63%) with DSG and 10.7% (95% CI: 7.8-14.7%; I2 = 39%) with GSG, with no significant subgroup difference (p = 0.080). DSG was associated with lower shunt dysfunction risk, with RR 0.41 (95% CI: 0.26-0.66; p = 0.0002; I2 = 0%), RD - 0.06 (95% CI: - 0.09 to - 0.03; p < 0.0001; I2 = 0%), and sHR 0.32 (95% CI: 0.17-0.59; p < 0.02; I2 = 0%). CONCLUSION: DSG use in TIPS was associated with significantly lower shunt dysfunction risk compared with GSG, while OHE risk does not differ between stent types. LEVEL OF EVIDENCE: Grade 3.",
+    "authors": [
+      "Bayona Molano María Del Pilar",
+      "Grippi Francisco",
+      "Kably Issam",
+      "Perreault Gabriel",
+      "Barrera Gutierrez Juan Carlos"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "간실질성 문-체 간단 우회로(Transjugular Intrahepatic Portosystemic Shunt, TIPS) 시술 시 전용 스텐트-그라프트(Dedicated Stent-graft, DSG) 대 제네릭 스텐트-그라프트(Generic Stent-graft, GSG)의 간성뇌증(Overt Hepatic Encephalopathy, OHE) 및 우회로 기능 부전(Shunt Dysfunction)에 대한 체계적 검토 및 메타분석",
+      "one_line": "간실질성 문-체 간 우회로(TIPS) 시술 시 전용 스텐트-그라프트(DSG) 사용은 제네릭 스텐트-그라프트(GSG)에 비해 우회로 기능 부전 위험을 유의하게 감소시키지만, 간성뇌증(OHE) 위험에는 차이가 없다.",
+      "design": "메타분석",
+      "subjects": "decompensated cirrhosis 환자 (N 미상, 후향적 연구)",
+      "intervention": "간실질성 문-체 간 우회로(TIPS) 시술 시 전용 스텐트-그라프트(DSG) 대 제네릭 스텐트-그라프트(GSG)",
+      "results": "1년 간성뇌증(OHE) 발생 위험: DSG군 14.3% (95% CI: 7.2-26.4%), GSG군 17.4% (95% CI: 8.1-33.4%), p = 0.611.  1년 우회로 기능 부전 발생 위험: DSG군 5.2% (95% CI: 2.6-10.2%), GSG군 10.7% (95% CI: 7.8-14.7%), p = 0.080.  DSG군 우회로 기능 부전 위험에 대한 상대 위험(Relative Risk, RR)은 0.41 (95% CI: 0.26-0.66; p = 0.0002), 위험 차이(Risk Difference, RD)는 -0.06 (95% CI: -0.09 to -0.03; p < 0.0001), 하위 분포 위험비(Sub-distribution Hazard Ratio, sHR)는 0.32 (95% CI: 0.17-0.59; p < 0.02)로, 모두 통계적으로 유의미한 감소를 보였다.",
+      "implication": "간실질성 문-체 간 우회로(TIPS) 시술 시 전용 스텐트-그라프트(DSG) 사용은 우회로 기능 부전 위험을 줄이는 데 도움이 될 수 있으며, 간성뇌증(OHE) 발생 위험에는 영향을 미치지 않는다."
+    }
+  },
+  {
+    "pmid": "42972069",
+    "doi": "10.1007/s00270-026-04675-1",
+    "title": "Association of Capsular Involvement with Delayed Re-intervention After Splenic Artery Embolization for Blunt Splenic Injury.",
+    "abstract": "PURPOSE: To evaluate whether splenic capsule involvement is associated with delayed re-intervention after splenic artery embolization for blunt splenic injury. MATERIALS AND METHODS: This retrospective single-center study included 329 consecutive patients undergoing splenic artery embolization for blunt splenic injury (2017-2025). Capsule involvement was defined as a laceration reaching the splenic surface with capsular disruption or communication with the perisplenic space on contrast-enhanced computed tomography. The primary outcome was delayed re-intervention. Cox and Firth regression were performed, with interobserver agreement assessed by Cohen's kappa. RESULTS: Delayed re-intervention occurred in 26 patients (7.9%) at a median of 6 days; all underwent repeat embolization; none required splenectomy. Twenty (76.9%) were detected on routine surveillance computed tomography without preceding deterioration. Capsule involvement was present in 25 of 26 events. Initial computed tomography showed vascular injury elsewhere in 25 of 26 patients, but neither computed tomography nor angiography showed pseudoaneurysm or active bleeding at the eventual lesion site. Re-intervention occurred in 25 of 245 patients with capsule involvement (10.2%) versus 1 of 84 without (1.2%). Capsule involvement was associated with re-intervention (hazard ratio, 6.82; 95% confidence interval, 1.62-28.74; p = 0.009), but significance was lost after reclassifying two events. Sensitivity, specificity, positive predictive value, and negative predictive value were 96.2%, 27.4%, 10.2%, and 98.8%; pre-consensus agreement was 97.6% (Cohen's kappa = 0.938). CONCLUSION: Capsule involvement was associated with delayed re-intervention, but the estimate was statistically fragile because only one capsule-negative event occurred. Surveillance-driven, single-center findings are exploratory; external validation is required before changes in surveillance practice. LEVEL OF EVIDENCE: Level 3, prognostic study.",
+    "authors": [
+      "Lee Hojun",
+      "Kwon Hoon",
+      "Kim Chang Won"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "둔상성 비장 손상에 대한 비장 동맥 색전술 시 낭후막 침범과 지연성 재시술의 연관성",
+      "one_line": "둔상성 비장 손상 환자의 비장 동맥 색전술 시 낭후막 침범은 지연성 재시술 발생 위험을 높이는 요인으로 관련되어 있으며, 이는 통계적으로 불안정할 수 있다.",
+      "design": "후향적 단일 센터 연구",
+      "subjects": "대상: 둔상성 비장 손상으로 비장 동맥 색전술을 받은 환자 329명 (2017-2025)",
+      "intervention": "비장 동맥 색전술(splenic artery embolization) 및 낭후막 침범(capsule involvement) 평가",
+      "results": "지연성 재시술은 26명 (7.9%)에서 발생했으며, 중앙값 6일 후였습니다. 낭후막 침범은 26명 중 25명(96.2%)에서 관찰되었습니다. 낭후막 침범군은 재시술 발생률이 245명 중 25명(10.2%)인 반면, 낭후막 침범이 없는 군은 84명 중 1명(1.2%)이었습니다. 낭후막 침범은 재시술과 연관되어 있었으며, 위험비(hazard ratio)는 6.82 (95% 신뢰 구간(confidence interval), 1.62-28.74; p = 0.009)였습니다. 하지만 두 사건을 재분류한 후에는 통계적 유의성이 사라졌습니다.",
+      "implication": "낭후막 침범은 지연성 재시술과 관련이 있을 수 있지만, 통계적 불안정성을 고려해야 합니다. 낭후막 침범이 없는 단일 사건의 존재는 결과 해석에 영향을 미칠 수 있으며, 추가적인 외부 검증이 필요합니다. 현재의 감시 관행 변경을 고려하기 전에 추가 연구가 필요합니다."
+    }
+  },
+  {
+    "pmid": "42972068",
+    "doi": "10.1007/s00270-026-04664-4",
+    "title": "Feasibility and Efficacy of Cryoablation as an Eyeball Salvage Therapy for Radiation-resistant Orbital/Choroidal Metastases.",
+    "abstract": "Orbital and choroidal metastases are rare and usually occur in disseminated disease. Treatment is palliative and aims to preserve visual function and maximize quality of life. When lesions progress despite radiotherapy, enucleation may become necessary, with major functional and psychological consequences. Cryoablation has been used in intraocular tumors such as retinoblastoma, but its use for orbital and choroidal metastases is rarely reported. We describe two patients in whom cryoablation was used as a minimally invasive, eye-preserving alternative to enucleation.",
+    "authors": [
+      "Ponti Alexandre",
+      "Holderbaum do Amaral Ricardo",
+      "Tonglet Andrea",
+      "Imbimbo Martina",
+      "Mederos Nuria",
+      "Nguyen-Ngoc Tu",
+      "Zhao Yan",
+      "Duran Rafael"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "방사선 저항성 안와/맥락막 전이 병변에 대한 동결 치료의 타당성 및 효과: 안구 보존 치료를 위한 연구",
+      "one_line": "방사선 치료에 반응하지 않는 안와/맥락막 전이 병변 환자에서 동결 치료가 안구 제거를 피하고 시력 유지를 가능하게 하는 효과적인 치료 옵션임을 보여주는 증례 보고.",
+      "design": "증례 보고 (Case Report)",
+      "subjects": "2명의 환자",
+      "intervention": "동결 치료(Cryoablation). 기존 방사선 치료에 반응하지 않는 안와(Orbital) 또는 맥락막(Choroidal) 전이 병변 환자에게 적용.",
+      "results": "두 명의 환자 모두 동결 치료를 통해 안구 제거(Enucleation) 없이 시력을 유지할 수 있었으며, 최소 침습적(Minimally invasive) 치료 방법으로 만족스러운 결과를 얻었다. 구체적인 생존 기간(Survival time) 또는 종양 크기 변화(Tumor size reduction)에 대한 수치는 보고되지 않았으나, 동결 치료 후 시력 유지 및 삶의 질 향상 효과를 보였다.",
+      "implication": "방사선 치료에 반응하지 않는 안와/맥락막 전이 병변 환자에게 동결 치료는 안구 제거를 피하고 시력을 유지할 수 있는 안전하고 효과적인 치료 옵션이 될 수 있으며, 추가적인 연구를 통해 동결 치료의 장기적인 효과와 최적의 적용 기준을 확인해야 한다."
+    }
+  },
+  {
+    "pmid": "42972067",
+    "doi": "10.1007/s00270-026-04663-5",
+    "title": "A Geographic Travel-time Analysis of Patient Access to Interventional Radiologists Across the USA.",
+    "abstract": "",
+    "authors": [
+      "Cottrell Jordan L",
+      "Miao Congcong",
+      "Bennett C Mason",
+      "Frazier Clayton",
+      "Jensen Hanna K"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  },
+  {
+    "pmid": "42972066",
+    "doi": "10.1007/s00270-026-04658-2",
+    "title": "Uterine Artery Embolization for Postpartum Hemorrhage: A 5-Year Single-Center Experience with Emphasis on Embolization Technique and Factors Associated with Clinical Failure.",
+    "abstract": "PURPOSE: To describe the embolization technique and clinical outcomes of uterine artery embolization (UAE) for refractory postpartum hemorrhage (PPH), and to identify variables associated with clinical failure. MATERIALS AND METHODS: This retrospective cohort study included 150 consecutive patients who underwent UAE for PPH at a single tertiary center (2021-2025). Clinical failure was defined as hysterectomy or repeat embolization (≥ 2 sessions). Variables associated with clinical failure were identified by univariable logistic regression and Fisher's exact test; pre-UAE transfusion was analyzed separately to assess reverse causality. RESULTS: Clinical success was achieved in 140/150 patients (93.3%); clinical failure occurred in 10/150 (6.7%), comprising hysterectomy in 4/10 and repeat embolization in 6/10. Uterine atony was the most common etiology (107/150, 71.3%). Additional vessel embolization was required in 47/150 patients (31.3%). In an exploratory subgroup analysis, emergency cesarean section had a higher failure rate than elective cesarean Sect. (5/32, 15.6% vs. 1/56, 1.8%; p = 0.022). On univariable analysis, higher total pRBC transfusion (OR 1.144; p = 0.003) and lower platelet count (OR 0.982; p = 0.023) were associated with clinical failure; pre-UAE transfusion was not (OR 1.168; p = 0.161), suggesting total pRBC reflects hemorrhage burden rather than antecedent risk. CONCLUSION: UAE achieved clinical success in 140/150 patients (93.3%); additional vessel embolization was required in 47/150 (31.3%). Total pRBC transfusion and platelet count were associated with clinical failure in univariable analysis; procedural variables were not. LEVEL OF EVIDENCE: Level 4, Case Series.",
+    "authors": [
+      "Lee Sul",
+      "Lee Hojun",
+      "Kwon Hoon",
+      "Kim Chang-Won",
+      "Kim Chae-Hwan",
+      "Kim Seung-Chul"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": {
+      "title_ko": "자궁 동맥 색전술(UAE)을 이용한 난치성 산후 출혈: 5년간의 단일 기관 경험과 색전술 기법 및 임상 실패 관련 요인 분석",
+      "one_line": "본 연구는 자궁 동맥 색전술(UAE)을 이용한 난치성 산후 출혈(PPH) 환자 150명을 대상으로 임상 결과 및 실패 관련 요인을 분석한 결과, 총 수혈량과 혈소판 감소가 임상 실패와 관련이 있음을 확인했습니다.",
+      "design": "후향적 코호트 연구(Retrospective Cohort Study)",
+      "subjects": "산후 출혈(PPH) 환자 150명 (2021-2025년, 단일 제3차 의료기관)",
+      "intervention": "자궁 동맥 색전술(Uterine Artery Embolization, UAE)",
+      "results": "임상 성공률은 93.3% (140/150명)였으며, 임상 실패는 6.7% (10/150명)로, 자궁 적출술(hysterectomy) 4명, 재색전술(repeat embolization) 6명으로 나타났습니다. 가장 흔한 원인은 자궁 무력증(uterine atony)으로 71.3% (107/150명)를 차지했습니다. 추가 혈관 색전술(additional vessel embolization)은 31.3% (47/150명)에서 필요했습니다. 응급 제왕절개술(emergency cesarean section)을 받은 환자군에서 전치 계획된 제왕절개술(elective cesarean section)을 받은 환자군보다 임상 실패율이 더 높았습니다 (15.6% vs. 1.8%, p = 0.022). 단변량 로지스틱 회귀 분석 결과, 총 적혈구 수혈량(pRBC) 증가(OR 1.144; p = 0.003) 및 혈소판 감소(OR 0.982; p = 0.023)가 임상 실패와 관련이 있었습니다. 수혈 전 pRBC 수혈은 실패와 관련이 없었습니다 (OR 1.168; p = 0.161).",
+      "implication": "자궁 동맥 색전술(UAE)은 난치성 산후 출혈(PPH)에 효과적인 치료법이지만, 총 수혈량과 혈소판 감소는 임상 실패의 위험 요인이므로, 이러한 요인들을 고려한 환자 관리 및 추가적인 연구가 필요합니다."
+    }
+  },
+  {
+    "pmid": "42972065",
+    "doi": "10.1007/s00270-026-04678-y",
+    "title": "By the Time You Read This Review, It Will Already Be Old.",
+    "abstract": "",
+    "authors": [
+      "Nizzi Edoardo",
+      "Costa Giacomo",
+      "Barabino Emanuele"
+    ],
+    "journal_abbr": "Cardiovasc Intervent Radiol",
+    "pub_date": "2026-11-02",
+    "journal": "CVIR",
+    "is_interest": false,
+    "interest_category": null,
+    "summary": null
+  }
+]
