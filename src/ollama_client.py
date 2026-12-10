@@ -13,7 +13,7 @@ _MODEL = config.OLLAMA_MODEL
 _HOST = config.OLLAMA_HOST
 _TIMEOUT = config.OLLAMA_TIMEOUT
 _TEMPERATURE = config.OLLAMA_TEMPERATURE
-
+_NUM_CTX = 8192
 
 def _classify_error(exc: Exception) -> tuple[Optional[int], str]:
     """Return (error_code, hint) from an Ollama exception."""
@@ -44,7 +44,7 @@ class OllamaClient:
                     model=_MODEL,
                     prompt=prompt,
                     format="json",
-                    options={"temperature": _TEMPERATURE},
+                    options={"temperature": _TEMPERATURE, "num_ctx": _NUM_CTX}, think=False,
                 )
                 raw_text = response.response
                 logger.debug("Ollama OK (attempt %d) response[:200]: %s", attempt + 1, raw_text[:200])
@@ -81,7 +81,7 @@ class OllamaClient:
                 response = self._client.generate(
                     model=_MODEL,
                     prompt=prompt,
-                    options={"temperature": _TEMPERATURE},
+                    options={"temperature": _TEMPERATURE, "num_ctx": _NUM_CTX}, think=False,
                 )
                 return response.response
 

@@ -6,6 +6,8 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader
 
+from .abstract_utils import split_abstract
+
 logger = logging.getLogger(__name__)
 
 BASE_DIR = Path(__file__).parent.parent
@@ -43,6 +45,7 @@ def _build_env() -> Environment:
         lstrip_blocks=True,
     )
     env.filters["format_authors"] = _format_authors
+    env.filters["split_abstract"] = split_abstract
     return env
 
 
